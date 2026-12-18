@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-18",
- "updated_at_et": "Fri Dec 18 2026 6:09 PM ET",
- "updated_at_iso": "2026-12-18T18:09:51-05:00",
+ "updated_at_et": "Fri Dec 18 2026 6:10 PM ET",
+ "updated_at_iso": "2026-12-18T18:10:08-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -4170,7 +4170,7 @@
     }
    }
   ],
-  "pulled_at_et": "Fri Dec 18 2026 6:09 PM ET"
+  "pulled_at_et": "Fri Dec 18 2026 6:10 PM ET"
  },
  "sports": {
   "NBA": {
@@ -46941,7 +46941,7 @@
   }
  },
  "prelock_status": {
-  "generated_et": "Fri Dec 18 2026 6:09 PM ET",
+  "generated_et": "Fri Dec 18 2026 6:10 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -46990,7 +46990,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261218&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 702940
+    "bytes": 702904
    },
    {
     "source": "espn_cfb",

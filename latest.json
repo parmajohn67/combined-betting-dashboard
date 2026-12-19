@@ -2,16 +2,16 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-19",
- "updated_at_et": "Sat Dec 19 2026 9:19 AM ET",
- "updated_at_iso": "2026-12-19T09:19:31-05:00",
+ "updated_at_et": "Sat Dec 19 2026 9:40 AM ET",
+ "updated_at_iso": "2026-12-19T09:40:12-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
  ],
  "model_data_source": {
   "path": "/cursor/stores/user/canvases/00274f6c-5672-404b-8396-b646f1073185/source.canvas.tsx",
-  "modified_et": "Sat Dec 19 2026 9:19 AM ET",
-  "sha1": "3851f7ed3253"
+  "modified_et": "Sat Dec 19 2026 9:40 AM ET",
+  "sha1": "81fe00bf47e4"
  },
  "live_odds_source": "Action Network public feed (Consensus + DraftKings, FanDuel, BetRivers, BetMGM); 0 Odds API credits",
  "action_network_game_match": {
@@ -2512,7 +2512,7 @@
    "line": "D'Andre Swift Over 11.5 Rush Attempts",
    "game": "Chicago Bears @ Buffalo Bills",
    "market": "jerome_lean",
-   "source": "Jerome v2",
+   "source": "Both · Bot main-line PASS",
    "game_status": "scheduled",
    "book": {
     "name": "DraftKings",
@@ -2521,13 +2521,13 @@
     "implied_pct": 48.5
    },
    "betting_bot": {
-    "proj": null,
-    "win_pct": null,
-    "fair_odds": null,
-    "ev_pct": null,
-    "confidence": null,
-    "availability": "Not modeled",
-    "edge_vs_book_pct": null
+    "proj": 12,
+    "win_pct": 54.6,
+    "fair_odds": -120,
+    "ev_pct": 12.48,
+    "confidence": "moderate",
+    "availability": "Ready",
+    "edge_vs_book_pct": 6.1
    },
    "jerome": {
     "proj": 12.43,
@@ -2541,18 +2541,18 @@
     "edge_vs_book_pct": 14.7
    },
    "confidence": {
-    "betting_bot": null,
+    "betting_bot": "moderate",
     "jerome": "shaky"
    },
    "availability": {
-    "betting_bot": "Not modeled",
+    "betting_bot": "Ready",
     "jerome": "available"
    },
    "best_model_win_pct": 63.2,
    "best_edge_vs_book_pct": 14.7,
    "straight_bet": true,
    "parlay_leg": false,
-   "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
+   "note": "Betting Bot PASS on main line (54.6%) · Bot play-down: 10+ Rush Att (70.9%, model-only, check live book price) · DK line now 10.5 · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
    "alt_milestone_line": false,
    "rank": 47,
    "rank_by_edge_vs_book": 2
@@ -2565,7 +2565,7 @@
    "line": "Emanuel Wilson Over 37.5 Rushing Yards",
    "game": "Seattle Seahawks @ Philadelphia Eagles",
    "market": "jerome_lean",
-   "source": "Jerome v2",
+   "source": "Both · Bot main-line PASS",
    "game_status": "scheduled",
    "book": {
     "name": "FanDuel",
@@ -2574,13 +2574,13 @@
     "implied_pct": 53.1
    },
    "betting_bot": {
-    "proj": null,
-    "win_pct": null,
-    "fair_odds": null,
-    "ev_pct": null,
-    "confidence": null,
-    "availability": "Not modeled",
-    "edge_vs_book_pct": null
+    "proj": 43.2,
+    "win_pct": 56.6,
+    "fair_odds": -130,
+    "ev_pct": 6.69,
+    "confidence": "moderate",
+    "availability": "Ready",
+    "edge_vs_book_pct": 3.5
    },
    "jerome": {
     "proj": 48.48,
@@ -2594,18 +2594,18 @@
     "edge_vs_book_pct": 9.7
    },
    "confidence": {
-    "betting_bot": null,
+    "betting_bot": "moderate",
     "jerome": "shaky"
    },
    "availability": {
-    "betting_bot": "Not modeled",
+    "betting_bot": "Ready",
     "jerome": "available"
    },
    "best_model_win_pct": 62.8,
    "best_edge_vs_book_pct": 9.7,
    "straight_bet": true,
    "parlay_leg": false,
-   "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 25+ rush yds",
+   "note": "Betting Bot PASS on main line (56.6%) · Bot play-down: 25+ Rush Yds (71.0%, model-only, check live book price) · DK line now 38.5 · Jerome conf: shaky · alt down to 25+ rush yds",
    "alt_milestone_line": false,
    "rank": 48,
    "rank_by_edge_vs_book": 6
@@ -2671,7 +2671,7 @@
    "line": "Jaxon Smith-Njigba Over 102.5 Receiving Yards",
    "game": "Seattle Seahawks @ Philadelphia Eagles",
    "market": "jerome_lean",
-   "source": "Jerome v2",
+   "source": "Both · Bot main-line PASS",
    "game_status": "scheduled",
    "book": {
     "name": "DraftKings",
@@ -2680,13 +2680,13 @@
     "implied_pct": 52.8
    },
    "betting_bot": {
-    "proj": null,
-    "win_pct": null,
-    "fair_odds": null,
-    "ev_pct": null,
-    "confidence": null,
-    "availability": "Not modeled",
-    "edge_vs_book_pct": null
+    "proj": 106.7,
+    "win_pct": 54.2,
+    "fair_odds": -118,
+    "ev_pct": 2.59,
+    "confidence": "moderate",
+    "availability": "Ready",
+    "edge_vs_book_pct": 1.4
    },
    "jerome": {
     "proj": 114.5,
@@ -2700,18 +2700,18 @@
     "edge_vs_book_pct": 7.9
    },
    "confidence": {
-    "betting_bot": null,
+    "betting_bot": "moderate",
     "jerome": "shaky"
    },
    "availability": {
-    "betting_bot": "Not modeled",
+    "betting_bot": "Ready",
     "jerome": "available"
    },
    "best_model_win_pct": 60.7,
    "best_edge_vs_book_pct": 7.9,
    "straight_bet": true,
    "parlay_leg": false,
-   "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 80+ rec yds",
+   "note": "Betting Bot PASS on main line (54.2%) · Bot play-down: 80+ Rec Yds (69.9%, model-only, check live book price) · DK line now 104.5 · Jerome conf: shaky · alt down to 80+ rec yds",
    "alt_milestone_line": false,
    "rank": 50,
    "rank_by_edge_vs_book": 7
@@ -2924,14 +2924,14 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -127,
-     "implied_pct": 55.9,
-     "best_odds": -127,
+     "odds": -125,
+     "implied_pct": 55.6,
+     "best_odds": -125,
      "best_book": "BetRivers",
      "books": {
       "DraftKings": -130,
       "FanDuel": -130,
-      "BetRivers": -127
+      "BetRivers": -125
      },
      "source": "Action Network live"
     },
@@ -2941,7 +2941,7 @@
      "proj_1p_home": 0.93,
      "win_pct": 55.2,
      "fair_odds": -123,
-     "edge_vs_book_pct": -0.7
+     "edge_vs_book_pct": -0.4
     },
     "jerome": {
      "win_pct": null,
@@ -2997,8 +2997,8 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -141,
-     "implied_pct": 58.5,
+     "odds": -145,
+     "implied_pct": 59.2,
      "best_odds": -140,
      "best_book": "BetMGM",
      "books": {
@@ -3015,7 +3015,7 @@
      "proj_1p_home": 0.93,
      "win_pct": 55.2,
      "fair_odds": -123,
-     "edge_vs_book_pct": -3.3
+     "edge_vs_book_pct": -4.0
     },
     "jerome": {
      "win_pct": null,
@@ -3136,7 +3136,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Sat Dec 19 2026 9:19 AM ET"
+  "pulled_at_et": "Sat Dec 19 2026 9:40 AM ET"
  },
  "sports": {
   "NBA": {
@@ -4693,11 +4693,11 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 170,
-        "implied_pct": 37.0,
+        "odds": 187,
+        "implied_pct": 34.8,
         "snapshot_odds": null,
-        "best_odds": 184,
-        "best_book": "DraftKings"
+        "best_odds": 205,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": null,
@@ -4719,17 +4719,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -210,
-        "implied_pct": 67.7,
+        "odds": -230,
+        "implied_pct": 69.7,
         "snapshot_odds": -198,
-        "best_odds": -190,
-        "best_book": "FanDuel"
+        "best_odds": -225,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 68,
         "fair_odds": -213,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.3
+        "edge_vs_book_pct": -1.7
        },
        "jerome": {
         "win_pct": null,
@@ -4988,8 +4988,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -206,
-        "implied_pct": 67.3,
+        "odds": -210,
+        "implied_pct": 67.7,
         "snapshot_odds": -203,
         "best_odds": -203,
         "best_book": "DraftKings"
@@ -4998,7 +4998,7 @@
         "win_pct": 62.2,
         "fair_odds": -165,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.1
+        "edge_vs_book_pct": -5.5
        },
        "jerome": {
         "win_pct": null,
@@ -7894,7 +7894,7 @@
         "odds": 170,
         "implied_pct": 37.0,
         "snapshot_odds": null,
-        "best_odds": 180,
+        "best_odds": 185,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -7943,17 +7943,17 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -148,
-        "implied_pct": 59.7,
+        "odds": -146,
+        "implied_pct": 59.3,
         "snapshot_odds": -148,
-        "best_odds": -145,
-        "best_book": "BetMGM"
+        "best_odds": -143,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 58.6,
         "fair_odds": -142,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.1
+        "edge_vs_book_pct": -0.7
        },
        "jerome": {
         "win_pct": null,
@@ -8169,8 +8169,8 @@
         "odds": 205,
         "implied_pct": 32.8,
         "snapshot_odds": null,
-        "best_odds": 220,
-        "best_book": "BetMGM"
+        "best_odds": 205,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": null,
@@ -8192,8 +8192,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -255,
-        "implied_pct": 71.8,
+        "odds": -250,
+        "implied_pct": 71.4,
         "snapshot_odds": -250,
         "best_odds": -250,
         "best_book": "DraftKings"
@@ -8202,7 +8202,7 @@
         "win_pct": 71.5,
         "fair_odds": -251,
         "verdict": "BIGGEST LEAN",
-        "edge_vs_book_pct": -0.3
+        "edge_vs_book_pct": 0.1
        },
        "jerome": {
         "win_pct": null,
@@ -8442,8 +8442,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 100,
-        "implied_pct": 50.0,
+        "odds": -102,
+        "implied_pct": 50.5,
         "snapshot_odds": null,
         "best_odds": 110,
         "best_book": "BetRivers"
@@ -8471,8 +8471,8 @@
         "odds": -120,
         "implied_pct": 54.5,
         "snapshot_odds": null,
-        "best_odds": -118,
-        "best_book": "FanDuel"
+        "best_odds": 100,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": null,
@@ -8795,8 +8795,8 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -218,
-        "implied_pct": 68.6,
+        "odds": -210,
+        "implied_pct": 67.7,
         "snapshot_odds": -215,
         "best_odds": -200,
         "best_book": "BetRivers"
@@ -8805,7 +8805,7 @@
         "win_pct": 68.6,
         "fair_odds": -218,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.0
+        "edge_vs_book_pct": 0.9
        },
        "jerome": {
         "win_pct": null,
@@ -9070,8 +9070,8 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -169,
-        "implied_pct": 62.8,
+        "odds": -167,
+        "implied_pct": 62.5,
         "snapshot_odds": -175,
         "best_odds": -160,
         "best_book": "BetMGM"
@@ -9080,7 +9080,7 @@
         "win_pct": 63.9,
         "fair_odds": -177,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 1.1
+        "edge_vs_book_pct": 1.4
        },
        "jerome": {
         "win_pct": null,
@@ -9597,8 +9597,8 @@
         "odds": -155,
         "implied_pct": 60.8,
         "snapshot_odds": -154,
-        "best_odds": -150,
-        "best_book": "BetRivers"
+        "best_odds": 125,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 61.2,
@@ -9620,8 +9620,8 @@
        "line": -1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 165,
-        "implied_pct": 37.7,
+        "odds": 170,
+        "implied_pct": 37.0,
         "snapshot_odds": 170,
         "best_odds": 170,
         "best_book": "DraftKings"
@@ -9630,7 +9630,7 @@
         "win_pct": 37.1,
         "fair_odds": 170,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.6
+        "edge_vs_book_pct": 0.1
        },
        "jerome": {
         "win_pct": null,
@@ -9646,8 +9646,8 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -200,
-        "implied_pct": 66.7,
+        "odds": -210,
+        "implied_pct": 67.7,
         "snapshot_odds": -205,
         "best_odds": -200,
         "best_book": "FanDuel"
@@ -9656,7 +9656,7 @@
         "win_pct": 62.9,
         "fair_odds": -170,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.8
+        "edge_vs_book_pct": -4.8
        },
        "jerome": {
         "win_pct": null,
@@ -11767,8 +11767,8 @@
         "odds": -109,
         "implied_pct": 52.2,
         "snapshot_odds": -107,
-        "best_odds": -105,
-        "best_book": "BetMGM"
+        "best_odds": -104,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 52.7,
@@ -11790,8 +11790,8 @@
        "line": 8.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -112,
-        "implied_pct": 52.8,
+        "odds": -114,
+        "implied_pct": 53.3,
         "snapshot_odds": -110,
         "best_odds": -108,
         "best_book": "BetRivers"
@@ -11800,7 +11800,7 @@
         "win_pct": 47.3,
         "fair_odds": 111,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.5
+        "edge_vs_book_pct": -6.0
        },
        "jerome": {
         "win_pct": null,
@@ -11970,8 +11970,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 319,
-        "implied_pct": 23.9,
+        "odds": 322,
+        "implied_pct": 23.7,
         "snapshot_odds": 347,
         "best_odds": 350,
         "best_book": "BetRivers"
@@ -11980,7 +11980,7 @@
         "win_pct": 23.1,
         "fair_odds": 333,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.8
+        "edge_vs_book_pct": -0.6
        },
        "jerome": {
         "win_pct": null,
@@ -11996,8 +11996,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -405,
-        "implied_pct": 80.2,
+        "odds": -425,
+        "implied_pct": 81.0,
         "snapshot_odds": -430,
         "best_odds": -398,
         "best_book": "DraftKings"
@@ -12006,7 +12006,7 @@
         "win_pct": 76.9,
         "fair_odds": -333,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -3.3
+        "edge_vs_book_pct": -4.1
        },
        "jerome": {
         "win_pct": null,
@@ -12125,8 +12125,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -425,
-        "implied_pct": 81.0,
+        "odds": -410,
+        "implied_pct": 80.4,
         "snapshot_odds": -410,
         "best_odds": -350,
         "best_book": "FanDuel"
@@ -12135,7 +12135,7 @@
         "win_pct": 76.8,
         "fair_odds": -331,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -4.2
+        "edge_vs_book_pct": -3.6
        },
        "jerome": {
         "win_pct": null,
@@ -12254,8 +12254,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -315,
-        "implied_pct": 75.9,
+        "odds": -312,
+        "implied_pct": 75.7,
         "snapshot_odds": -310,
         "best_odds": -300,
         "best_book": "BetMGM"
@@ -12264,7 +12264,7 @@
         "win_pct": 75.7,
         "fair_odds": -312,
         "verdict": "BIGGEST LEAN",
-        "edge_vs_book_pct": -0.2
+        "edge_vs_book_pct": 0.0
        },
        "jerome": {
         "win_pct": null,
@@ -12357,17 +12357,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -417,
-        "implied_pct": 80.7,
+        "odds": -400,
+        "implied_pct": 80.0,
         "snapshot_odds": -375,
-        "best_odds": -375,
+        "best_odds": -397,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 75.3,
         "fair_odds": -305,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -5.4
+        "edge_vs_book_pct": -4.7
        },
        "jerome": {
         "win_pct": null,
@@ -12383,8 +12383,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 320,
-        "implied_pct": 23.8,
+        "odds": 315,
+        "implied_pct": 24.1,
         "snapshot_odds": 320,
         "best_odds": 350,
         "best_book": "BetRivers"
@@ -12393,7 +12393,7 @@
         "win_pct": 24.7,
         "fair_odds": 305,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.9
+        "edge_vs_book_pct": 0.6
        },
        "jerome": {
         "win_pct": null,
@@ -12564,8 +12564,8 @@
        "line": 8.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -109,
-        "implied_pct": 52.2,
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -109,
         "best_odds": -109,
         "best_book": "DraftKings"
@@ -12574,7 +12574,7 @@
         "win_pct": 52.8,
         "fair_odds": -112,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.6
+        "edge_vs_book_pct": 0.4
        },
        "jerome": {
         "win_pct": null,
@@ -12821,10 +12821,10 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 182,
-        "implied_pct": 35.5,
+        "odds": 185,
+        "implied_pct": 35.1,
         "snapshot_odds": null,
-        "best_odds": 195,
+        "best_odds": 188,
         "best_book": "DraftKings"
        },
        "betting_bot": {
@@ -12847,8 +12847,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -225,
-        "implied_pct": 69.2,
+        "odds": -222,
+        "implied_pct": 68.9,
         "snapshot_odds": -265,
         "best_odds": -210,
         "best_book": "FanDuel"
@@ -12857,7 +12857,7 @@
         "win_pct": 72.6,
         "fair_odds": -265,
         "verdict": "BIGGEST LEAN",
-        "edge_vs_book_pct": 3.4
+        "edge_vs_book_pct": 3.7
        },
        "jerome": {
         "win_pct": null,
@@ -13056,7 +13056,7 @@
         "odds": -250,
         "implied_pct": 71.4,
         "snapshot_odds": -250,
-        "best_odds": -245,
+        "best_odds": -225,
         "best_book": "FanDuel"
        },
        "betting_bot": {
@@ -13259,8 +13259,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -250,
-        "implied_pct": 71.4,
+        "odds": -237,
+        "implied_pct": 70.3,
         "snapshot_odds": -225,
         "best_odds": -225,
         "best_book": "FanDuel"
@@ -13269,7 +13269,7 @@
         "win_pct": 66.8,
         "fair_odds": -201,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -4.6
+        "edge_vs_book_pct": -3.5
        },
        "jerome": {
         "win_pct": null,
@@ -13285,8 +13285,8 @@
        "line": -5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -113,
-        "implied_pct": 53.1,
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
         "best_odds": -110,
         "best_book": "FanDuel"
@@ -13295,7 +13295,7 @@
         "win_pct": 48.4,
         "fair_odds": 107,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.7
+        "edge_vs_book_pct": -4.0
        },
        "jerome": {
         "win_pct": null,
@@ -13311,17 +13311,17 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "odds": -109,
+        "implied_pct": 52.2,
         "snapshot_odds": -106,
-        "best_odds": -105,
-        "best_book": "BetMGM"
+        "best_odds": -106,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 51.6,
         "fair_odds": -107,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.3
+        "edge_vs_book_pct": -0.6
        },
        "jerome": {
         "win_pct": null,
@@ -13391,7 +13391,7 @@
         "odds": -197,
         "implied_pct": 66.3,
         "snapshot_odds": -192,
-        "best_odds": -192,
+        "best_odds": -194,
         "best_book": "FanDuel"
        },
        "betting_bot": {
@@ -13645,11 +13645,11 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 168,
-        "implied_pct": 37.3,
+        "odds": 170,
+        "implied_pct": 37.0,
         "snapshot_odds": null,
-        "best_odds": 170,
-        "best_book": "BetMGM"
+        "best_odds": 172,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": null,
@@ -13671,17 +13671,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -200,
-        "implied_pct": 66.7,
+        "odds": -210,
+        "implied_pct": 67.7,
         "snapshot_odds": -188,
-        "best_odds": -192,
-        "best_book": "DraftKings"
+        "best_odds": -205,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 63,
         "fair_odds": -170,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -3.7
+        "edge_vs_book_pct": -4.7
        },
        "jerome": {
         "win_pct": null,
@@ -13854,7 +13854,7 @@
         "odds": -160,
         "implied_pct": 61.5,
         "snapshot_odds": -166,
-        "best_odds": -150,
+        "best_odds": -156,
         "best_book": "FanDuel"
        },
        "betting_bot": {
@@ -13980,8 +13980,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -132,
-        "implied_pct": 56.9,
+        "odds": -131,
+        "implied_pct": 56.7,
         "snapshot_odds": null,
         "best_odds": -122,
         "best_book": "BetRivers"
@@ -13996,7 +13996,7 @@
         "win_pct": 64,
         "fair_odds": -178,
         "source": "own",
-        "edge_vs_book_pct": 7.1
+        "edge_vs_book_pct": 7.3
        }
       },
       {
@@ -14035,8 +14035,8 @@
         "odds": -108,
         "implied_pct": 51.9,
         "snapshot_odds": -107,
-        "best_odds": -105,
-        "best_book": "BetMGM"
+        "best_odds": -104,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 45.7,
@@ -14109,8 +14109,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 245,
-        "implied_pct": 29.0,
+        "odds": 242,
+        "implied_pct": 29.2,
         "snapshot_odds": null,
         "best_odds": 250,
         "best_book": "BetRivers"
@@ -14135,17 +14135,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -302,
-        "implied_pct": 75.1,
+        "odds": -300,
+        "implied_pct": 75.0,
         "snapshot_odds": -300,
-        "best_odds": -300,
-        "best_book": "FanDuel"
+        "best_odds": -295,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 66.1,
         "fair_odds": -195,
         "verdict": "PASS",
-        "edge_vs_book_pct": -9.0
+        "edge_vs_book_pct": -8.9
        },
        "jerome": {
         "win_pct": null,
@@ -14164,8 +14164,8 @@
         "odds": -105,
         "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -105,
-        "best_book": "DraftKings"
+        "best_odds": -102,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 42.9,
@@ -14793,10 +14793,10 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 163,
-        "implied_pct": 38.0,
+        "odds": 160,
+        "implied_pct": 38.5,
         "snapshot_odds": null,
-        "best_odds": 185,
+        "best_odds": 165,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -14819,17 +14819,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -200,
-        "implied_pct": 66.7,
+        "odds": -196,
+        "implied_pct": 66.2,
         "snapshot_odds": -198,
-        "best_odds": -198,
-        "best_book": "DraftKings"
+        "best_odds": -190,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 63.4,
         "fair_odds": -173,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -3.3
+        "edge_vs_book_pct": -2.8
        },
        "jerome": {
         "win_pct": null,
@@ -15064,7 +15064,7 @@
      "line": "D'Andre Swift Over 11.5 Rush Attempts",
      "game": "Chicago Bears @ Buffalo Bills",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15073,13 +15073,13 @@
       "implied_pct": 48.5
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 12,
+      "win_pct": 54.6,
+      "fair_odds": -120,
+      "ev_pct": 12.48,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 6.1
      },
      "jerome": {
       "proj": 12.43,
@@ -15093,18 +15093,18 @@
       "edge_vs_book_pct": 14.7
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 63.2,
      "best_edge_vs_book_pct": 14.7,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
+     "note": "Betting Bot PASS on main line (54.6%) · Bot play-down: 10+ Rush Att (70.9%, model-only, check live book price) · DK line now 10.5 · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
      "alt_milestone_line": false
     },
     {
@@ -15115,7 +15115,7 @@
      "line": "Emanuel Wilson Over 37.5 Rushing Yards",
      "game": "Seattle Seahawks @ Philadelphia Eagles",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "FanDuel",
@@ -15124,13 +15124,13 @@
       "implied_pct": 53.1
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 43.2,
+      "win_pct": 56.6,
+      "fair_odds": -130,
+      "ev_pct": 6.69,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 3.5
      },
      "jerome": {
       "proj": 48.48,
@@ -15144,18 +15144,18 @@
       "edge_vs_book_pct": 9.7
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 62.8,
      "best_edge_vs_book_pct": 9.7,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 25+ rush yds",
+     "note": "Betting Bot PASS on main line (56.6%) · Bot play-down: 25+ Rush Yds (71.0%, model-only, check live book price) · DK line now 38.5 · Jerome conf: shaky · alt down to 25+ rush yds",
      "alt_milestone_line": false
     },
     {
@@ -15166,7 +15166,7 @@
      "line": "Jaxon Smith-Njigba Over 102.5 Receiving Yards",
      "game": "Seattle Seahawks @ Philadelphia Eagles",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15175,13 +15175,13 @@
       "implied_pct": 52.8
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 106.7,
+      "win_pct": 54.2,
+      "fair_odds": -118,
+      "ev_pct": 2.59,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 1.4
      },
      "jerome": {
       "proj": 114.5,
@@ -15195,18 +15195,18 @@
       "edge_vs_book_pct": 7.9
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 60.7,
      "best_edge_vs_book_pct": 7.9,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 80+ rec yds",
+     "note": "Betting Bot PASS on main line (54.2%) · Bot play-down: 80+ Rec Yds (69.9%, model-only, check live book price) · DK line now 104.5 · Jerome conf: shaky · alt down to 80+ rec yds",
      "alt_milestone_line": false
     }
    ],
@@ -15220,7 +15220,7 @@
      "line": "D'Andre Swift Over 11.5 Rush Attempts",
      "game": "Chicago Bears @ Buffalo Bills",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15229,13 +15229,13 @@
       "implied_pct": 48.5
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 12,
+      "win_pct": 54.6,
+      "fair_odds": -120,
+      "ev_pct": 12.48,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 6.1
      },
      "jerome": {
       "proj": 12.43,
@@ -15249,18 +15249,18 @@
       "edge_vs_book_pct": 14.7
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 63.2,
      "best_edge_vs_book_pct": 14.7,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
+     "note": "Betting Bot PASS on main line (54.6%) · Bot play-down: 10+ Rush Att (70.9%, model-only, check live book price) · DK line now 10.5 · Jerome conf: shaky · Jerome: builder leg only / alt down to 9+ carries",
      "alt_milestone_line": false
     },
     {
@@ -15271,7 +15271,7 @@
      "line": "Emanuel Wilson Over 37.5 Rushing Yards",
      "game": "Seattle Seahawks @ Philadelphia Eagles",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "FanDuel",
@@ -15280,13 +15280,13 @@
       "implied_pct": 53.1
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 43.2,
+      "win_pct": 56.6,
+      "fair_odds": -130,
+      "ev_pct": 6.69,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 3.5
      },
      "jerome": {
       "proj": 48.48,
@@ -15300,18 +15300,18 @@
       "edge_vs_book_pct": 9.7
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 62.8,
      "best_edge_vs_book_pct": 9.7,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 25+ rush yds",
+     "note": "Betting Bot PASS on main line (56.6%) · Bot play-down: 25+ Rush Yds (71.0%, model-only, check live book price) · DK line now 38.5 · Jerome conf: shaky · alt down to 25+ rush yds",
      "alt_milestone_line": false
     },
     {
@@ -15322,7 +15322,7 @@
      "line": "Jaxon Smith-Njigba Over 102.5 Receiving Yards",
      "game": "Seattle Seahawks @ Philadelphia Eagles",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15331,13 +15331,13 @@
       "implied_pct": 52.8
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 106.7,
+      "win_pct": 54.2,
+      "fair_odds": -118,
+      "ev_pct": 2.59,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 1.4
      },
      "jerome": {
       "proj": 114.5,
@@ -15351,18 +15351,18 @@
       "edge_vs_book_pct": 7.9
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 60.7,
      "best_edge_vs_book_pct": 7.9,
      "straight_bet": true,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 80+ rec yds",
+     "note": "Betting Bot PASS on main line (54.2%) · Bot play-down: 80+ Rec Yds (69.9%, model-only, check live book price) · DK line now 104.5 · Jerome conf: shaky · alt down to 80+ rec yds",
      "alt_milestone_line": false
     },
     {
@@ -15373,7 +15373,7 @@
      "line": "Khalil Shakir Over 57.5 Receiving Yards",
      "game": "Chicago Bears @ Buffalo Bills",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15382,13 +15382,13 @@
       "implied_pct": 52.4
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 61.5,
+      "win_pct": 52.5,
+      "fair_odds": -110,
+      "ev_pct": 0.23,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": 0.1
      },
      "jerome": {
       "proj": 70.25,
@@ -15402,18 +15402,18 @@
       "edge_vs_book_pct": 6.1
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 58.5,
      "best_edge_vs_book_pct": 6.1,
      "straight_bet": false,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · alt down to 40+ rec yds",
+     "note": "Betting Bot PASS on main line (52.5%) · Bot play-down: 40+ Rec Yds (70.2%, model-only, check live book price) · DK line now 58.5 · Jerome conf: shaky · alt down to 40+ rec yds",
      "alt_milestone_line": false
     },
     {
@@ -15424,7 +15424,7 @@
      "line": "James Cook Over 18.5 Rush Attempts",
      "game": "Chicago Bears @ Buffalo Bills",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15433,13 +15433,13 @@
       "implied_pct": 53.9
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 19,
+      "win_pct": 53.6,
+      "fair_odds": -116,
+      "ev_pct": -0.59,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": -0.3
      },
      "jerome": {
       "proj": 20.02,
@@ -15453,69 +15453,18 @@
       "edge_vs_book_pct": 3.6
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
      "best_model_win_pct": 57.5,
      "best_edge_vs_book_pct": 3.6,
      "straight_bet": false,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky",
-     "alt_milestone_line": false
-    },
-    {
-     "id": "NFL-j-6",
-     "sport": "NFL",
-     "game_id": "nfl-chi-buf",
-     "pick": "Josh Allen Over 30.5 Pass Attempts",
-     "line": "Josh Allen Over 30.5 Pass Attempts",
-     "game": "Chicago Bears @ Buffalo Bills",
-     "market": "jerome_lean",
-     "source": "Jerome v2",
-     "game_status": "scheduled",
-     "book": {
-      "name": "DraftKings",
-      "abbr": "DK",
-      "odds": -112,
-      "implied_pct": 52.8
-     },
-     "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
-     },
-     "jerome": {
-      "proj": 32.08,
-      "proj_label": null,
-      "win_pct": 55.8,
-      "fair_odds": -126,
-      "grade": "C+",
-      "source": "own",
-      "confidence": "shaky",
-      "availability": "available",
-      "edge_vs_book_pct": 3.0
-     },
-     "confidence": {
-      "betting_bot": null,
-      "jerome": "shaky"
-     },
-     "availability": {
-      "betting_bot": "Not modeled",
-      "jerome": "available"
-     },
-     "best_model_win_pct": 55.8,
-     "best_edge_vs_book_pct": 3.0,
-     "straight_bet": false,
-     "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky",
+     "note": "Betting Bot PASS on main line (53.6%) · Bot play-down: 16+ Rush Att (69.2%, model-only, check live book price) · Jerome conf: shaky",
      "alt_milestone_line": false
     },
     {
@@ -15526,7 +15475,7 @@
      "line": "DeVonta Smith Over 4.5 Receptions",
      "game": "Seattle Seahawks @ Philadelphia Eagles",
      "market": "jerome_lean",
-     "source": "Jerome v2",
+     "source": "Both · Bot main-line PASS",
      "game_status": "scheduled",
      "book": {
       "name": "DraftKings",
@@ -15535,13 +15484,13 @@
       "implied_pct": 59.5
      },
      "betting_bot": {
-      "proj": null,
-      "win_pct": null,
-      "fair_odds": null,
-      "ev_pct": null,
-      "confidence": null,
-      "availability": "Not modeled",
-      "edge_vs_book_pct": null
+      "proj": 5,
+      "win_pct": 56.9,
+      "fair_odds": -132,
+      "ev_pct": -4.39,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": -2.6
      },
      "jerome": {
       "proj": 4.51,
@@ -15555,18 +15504,69 @@
       "edge_vs_book_pct": -6.5
      },
      "confidence": {
-      "betting_bot": null,
+      "betting_bot": "moderate",
       "jerome": "shaky"
      },
      "availability": {
-      "betting_bot": "Not modeled",
+      "betting_bot": "Ready",
       "jerome": "available"
      },
-     "best_model_win_pct": 53,
-     "best_edge_vs_book_pct": -6.5,
+     "best_model_win_pct": 56.9,
+     "best_edge_vs_book_pct": -2.6,
      "straight_bet": false,
      "parlay_leg": false,
-     "note": "Betting Bot has no NFL player-prop model · Jerome conf: shaky · DK 4.5 only (FD 5.5 is a pass)",
+     "note": "Betting Bot PASS on main line (56.9%) · Bot play-down: 3+ Receptions (76.4%, model-only, check live book price) · Jerome conf: shaky · DK 4.5 only (FD 5.5 is a pass)",
+     "alt_milestone_line": false
+    },
+    {
+     "id": "NFL-j-6",
+     "sport": "NFL",
+     "game_id": "nfl-chi-buf",
+     "pick": "Josh Allen Over 30.5 Pass Attempts",
+     "line": "Josh Allen Over 30.5 Pass Attempts",
+     "game": "Chicago Bears @ Buffalo Bills",
+     "market": "jerome_lean",
+     "source": "Both · Bot main-line PASS",
+     "game_status": "scheduled",
+     "book": {
+      "name": "DraftKings",
+      "abbr": "DK",
+      "odds": -112,
+      "implied_pct": 52.8
+     },
+     "betting_bot": {
+      "proj": 30.5,
+      "win_pct": 51.9,
+      "fair_odds": -108,
+      "ev_pct": -1.76,
+      "confidence": "moderate",
+      "availability": "Ready",
+      "edge_vs_book_pct": -0.9
+     },
+     "jerome": {
+      "proj": 32.08,
+      "proj_label": null,
+      "win_pct": 55.8,
+      "fair_odds": -126,
+      "grade": "C+",
+      "source": "own",
+      "confidence": "shaky",
+      "availability": "available",
+      "edge_vs_book_pct": 3.0
+     },
+     "confidence": {
+      "betting_bot": "moderate",
+      "jerome": "shaky"
+     },
+     "availability": {
+      "betting_bot": "Ready",
+      "jerome": "available"
+     },
+     "best_model_win_pct": 55.8,
+     "best_edge_vs_book_pct": 3.0,
+     "straight_bet": false,
+     "parlay_leg": false,
+     "note": "Betting Bot PASS on main line (51.9%) · Bot play-down: 26+ Pass Att (75.0%, model-only, check live book price) · Jerome conf: shaky",
      "alt_milestone_line": false
     }
    ],
@@ -15585,7 +15585,7 @@
      "betting_bot_projection": {
       "away": null,
       "home": null,
-      "total": null,
+      "total": 39.5,
       "margin_away_minus_home": null
      },
      "jerome_projection": {
@@ -15698,6 +15698,60 @@
         "source": null,
         "edge_vs_book_pct": null
        }
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "pick": "Seattle Seahawks @ Philadelphia Eagles Over 39.5",
+       "line": 39.5,
+       "book": {
+        "name": "Consensus (live)",
+        "odds": -113,
+        "implied_pct": 53.1,
+        "snapshot_odds": -105,
+        "best_odds": -114,
+        "best_book": "DraftKings"
+       },
+       "betting_bot": {
+        "win_pct": 49.8,
+        "fair_odds": 101,
+        "verdict": "PASS",
+        "edge_vs_book_pct": -3.3
+       },
+       "jerome": {
+        "win_pct": null,
+        "fair_odds": null,
+        "source": null,
+        "edge_vs_book_pct": null,
+        "jerome_line": null
+       }
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "pick": "Seattle Seahawks @ Philadelphia Eagles Under 39.5",
+       "line": 39.5,
+       "book": {
+        "name": "Consensus (live)",
+        "odds": -113,
+        "implied_pct": 53.1,
+        "snapshot_odds": -114,
+        "best_odds": -114,
+        "best_book": "DraftKings"
+       },
+       "betting_bot": {
+        "win_pct": 50.2,
+        "fair_odds": -101,
+        "verdict": "PASS",
+        "edge_vs_book_pct": -2.9
+       },
+       "jerome": {
+        "win_pct": null,
+        "fair_odds": null,
+        "source": null,
+        "edge_vs_book_pct": null,
+        "jerome_line": null
+       }
       }
      ]
     },
@@ -15714,7 +15768,7 @@
      "betting_bot_projection": {
       "away": null,
       "home": null,
-      "total": null,
+      "total": 53.8,
       "margin_away_minus_home": null
      },
      "jerome_projection": {
@@ -15734,8 +15788,8 @@
         "odds": 150,
         "implied_pct": 40.0,
         "snapshot_odds": 145,
-        "best_odds": 152,
-        "best_book": "DraftKings"
+        "best_odds": 150,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 35.9,
@@ -15757,17 +15811,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -181,
-        "implied_pct": 64.4,
+        "odds": -178,
+        "implied_pct": 64.0,
         "snapshot_odds": -172,
-        "best_odds": -175,
-        "best_book": "BetRivers"
+        "best_odds": -171,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 64.1,
         "fair_odds": -179,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -0.3
+        "edge_vs_book_pct": 0.1
        },
        "jerome": {
         "win_pct": null,
@@ -15783,8 +15837,8 @@
        "line": -3,
        "book": {
         "name": "Consensus (live)",
-        "odds": -115,
-        "implied_pct": 53.5,
+        "odds": -116,
+        "implied_pct": 53.7,
         "snapshot_odds": -115,
         "best_odds": -115,
         "best_book": "BetRivers"
@@ -15793,7 +15847,7 @@
         "win_pct": 54.2,
         "fair_odds": -118,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.7
+        "edge_vs_book_pct": 0.5
        },
        "jerome": {
         "win_pct": null,
@@ -15809,23 +15863,77 @@
        "line": 3,
        "book": {
         "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "odds": -103,
+        "implied_pct": 50.7,
         "snapshot_odds": -104,
-        "best_odds": -106,
-        "best_book": "BetRivers"
+        "best_odds": -103,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 45.8,
         "fair_odds": 118,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.7
+        "edge_vs_book_pct": -4.9
        },
        "jerome": {
         "win_pct": null,
         "fair_odds": null,
         "source": null,
         "edge_vs_book_pct": null
+       }
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "pick": "Chicago Bears @ Buffalo Bills Over 55.5",
+       "line": 55.5,
+       "book": {
+        "name": "Consensus (live)",
+        "odds": -106,
+        "implied_pct": 51.5,
+        "snapshot_odds": -114,
+        "best_odds": -106,
+        "best_book": "FanDuel"
+       },
+       "betting_bot": {
+        "win_pct": 43.6,
+        "fair_odds": 129,
+        "verdict": "PASS",
+        "edge_vs_book_pct": -7.9
+       },
+       "jerome": {
+        "win_pct": null,
+        "fair_odds": null,
+        "source": null,
+        "edge_vs_book_pct": null,
+        "jerome_line": null
+       }
+      },
+      {
+       "market": "total",
+       "side": "under",
+       "pick": "Chicago Bears @ Buffalo Bills Under 55.5",
+       "line": 55.5,
+       "book": {
+        "name": "Consensus (live)",
+        "odds": -106,
+        "implied_pct": 51.5,
+        "snapshot_odds": -103,
+        "best_odds": -106,
+        "best_book": "FanDuel"
+       },
+       "betting_bot": {
+        "win_pct": 56.4,
+        "fair_odds": -129,
+        "verdict": "PASS",
+        "edge_vs_book_pct": 4.9
+       },
+       "jerome": {
+        "win_pct": null,
+        "fair_odds": null,
+        "source": null,
+        "edge_vs_book_pct": null,
+        "jerome_line": null
        }
       }
      ]
@@ -15841,7 +15949,7 @@
   }
  },
  "prelock_status": {
-  "generated_et": "Sat Dec 19 2026 9:19 AM ET",
+  "generated_et": "Sat Dec 19 2026 9:40 AM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -15883,14 +15991,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261219&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 1661044
+    "bytes": 1665759
    },
    {
     "source": "espn_cfb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261219&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 61288
+    "bytes": 61287
    }
   ],
   "nhl_goalies": [

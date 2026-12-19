@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-19",
- "updated_at_et": "Sat Dec 19 2026 9:40 AM ET",
- "updated_at_iso": "2026-12-19T09:40:12-05:00",
+ "updated_at_et": "Sat Dec 19 2026 9:41 AM ET",
+ "updated_at_iso": "2026-12-19T09:41:12-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -3136,7 +3136,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Sat Dec 19 2026 9:40 AM ET"
+  "pulled_at_et": "Sat Dec 19 2026 9:41 AM ET"
  },
  "sports": {
   "NBA": {
@@ -13027,8 +13027,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 202,
-        "implied_pct": 33.1,
+        "odds": 190,
+        "implied_pct": 34.5,
         "snapshot_odds": null,
         "best_odds": 210,
         "best_book": "DraftKings"
@@ -13053,8 +13053,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -250,
-        "implied_pct": 71.4,
+        "odds": -235,
+        "implied_pct": 70.1,
         "snapshot_odds": -250,
         "best_odds": -225,
         "best_book": "FanDuel"
@@ -13063,7 +13063,7 @@
         "win_pct": 70.2,
         "fair_odds": -236,
         "verdict": "BIGGEST LEAN",
-        "edge_vs_book_pct": -1.2
+        "edge_vs_book_pct": 0.1
        },
        "jerome": {
         "win_pct": null,
@@ -13439,8 +13439,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 152,
-        "implied_pct": 39.7,
+        "odds": 153,
+        "implied_pct": 39.5,
         "snapshot_odds": null,
         "best_odds": 156,
         "best_book": "DraftKings"
@@ -15948,8 +15948,726 @@
    }
   }
  },
+ "nfl_head_to_head": {
+  "count": 7,
+  "note": "Side-by-side Betting Bot Model vs Jerome's Model on every NFL prop Jerome published. Betting Bot play-down alts are model-only; check the live book price.",
+  "comparisons": [
+   {
+    "game_id": "nfl-chi-buf",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "player": "D'Andre Swift",
+    "pick": "D'Andre Swift Over 11.5 Rush Attempts",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": 106,
+     "implied_pct": 48.5,
+     "current_dk_line": 10.5
+    },
+    "betting_bot": {
+     "proj": 12,
+     "win_pct": 54.6,
+     "fair_odds": -120,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "10+ Rush Att",
+      "model_hit_pct": 70.9,
+      "model_fair_odds": -244,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 12.43,
+     "win_pct": 63.2,
+     "fair_odds": -172,
+     "grade": "B-",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-sea-phi",
+    "game": "Seattle Seahawks @ Philadelphia Eagles",
+    "player": "Emanuel Wilson",
+    "pick": "Emanuel Wilson Over 37.5 Rushing Yards",
+    "book": {
+     "name": "FanDuel",
+     "abbr": "FD",
+     "odds": -113,
+     "implied_pct": 53.1,
+     "current_dk_line": 38.5
+    },
+    "betting_bot": {
+     "proj": 43.2,
+     "win_pct": 56.6,
+     "fair_odds": -130,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "25+ Rush Yds",
+      "model_hit_pct": 71,
+      "model_fair_odds": -245,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 48.48,
+     "win_pct": 62.8,
+     "fair_odds": -169,
+     "grade": "B-",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-sea-phi",
+    "game": "Seattle Seahawks @ Philadelphia Eagles",
+    "player": "Jaxon Smith-Njigba",
+    "pick": "Jaxon Smith-Njigba Over 102.5 Receiving Yards",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": -112,
+     "implied_pct": 52.8,
+     "current_dk_line": 104.5
+    },
+    "betting_bot": {
+     "proj": 106.7,
+     "win_pct": 54.2,
+     "fair_odds": -118,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "80+ Rec Yds",
+      "model_hit_pct": 69.9,
+      "model_fair_odds": -232,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 114.5,
+     "win_pct": 60.7,
+     "fair_odds": -154,
+     "grade": "B-",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-chi-buf",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "player": "Khalil Shakir",
+    "pick": "Khalil Shakir Over 57.5 Receiving Yards",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": -110,
+     "implied_pct": 52.4,
+     "current_dk_line": 58.5
+    },
+    "betting_bot": {
+     "proj": 61.5,
+     "win_pct": 52.5,
+     "fair_odds": -110,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "40+ Rec Yds",
+      "model_hit_pct": 70.2,
+      "model_fair_odds": -235,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 70.25,
+     "win_pct": 58.5,
+     "fair_odds": -141,
+     "grade": "C+",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-chi-buf",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "player": "James Cook III",
+    "pick": "James Cook III Over 18.5 Rush Attempts",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": -117,
+     "implied_pct": 53.9,
+     "current_dk_line": null
+    },
+    "betting_bot": {
+     "proj": 19,
+     "win_pct": 53.6,
+     "fair_odds": -116,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "16+ Rush Att",
+      "model_hit_pct": 69.2,
+      "model_fair_odds": -225,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 20.02,
+     "win_pct": 57.5,
+     "fair_odds": -135,
+     "grade": "C+",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-chi-buf",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "player": "Josh Allen",
+    "pick": "Josh Allen Over 30.5 Pass Attempts",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": -112,
+     "implied_pct": 52.8,
+     "current_dk_line": null
+    },
+    "betting_bot": {
+     "proj": 30.5,
+     "win_pct": 51.9,
+     "fair_odds": -108,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "26+ Pass Att",
+      "model_hit_pct": 75,
+      "model_fair_odds": -300,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 32.08,
+     "win_pct": 55.8,
+     "fair_odds": -126,
+     "grade": "C+",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   },
+   {
+    "game_id": "nfl-sea-phi",
+    "game": "Seattle Seahawks @ Philadelphia Eagles",
+    "player": "DeVonta Smith",
+    "pick": "DeVonta Smith Over 4.5 Receptions",
+    "book": {
+     "name": "DraftKings",
+     "abbr": "DK",
+     "odds": -147,
+     "implied_pct": 59.5,
+     "current_dk_line": null
+    },
+    "betting_bot": {
+     "proj": 5,
+     "win_pct": 56.9,
+     "fair_odds": -132,
+     "main_line_verdict": "PASS",
+     "play_down_alt": {
+      "line": "3+ Receptions",
+      "model_hit_pct": 76.4,
+      "model_fair_odds": -323,
+      "price": "model-only, unpriced - check live book price"
+     }
+    },
+    "jerome": {
+     "proj": 4.51,
+     "win_pct": 53,
+     "fair_odds": -113,
+     "grade": "C",
+     "source": "v2",
+     "confidence": "shaky"
+    }
+   }
+  ],
+  "game_totals": [
+   {
+    "game_id": "nfl-sea-phi",
+    "game": "SEA @ PHI",
+    "book_total": 39.5,
+    "book_odds": {
+     "DK": {
+      "over": -106,
+      "under": -114
+     },
+     "FD": {
+      "over": -105,
+      "under": -115
+     }
+    },
+    "betting_bot": {
+     "proj_total": 39.5,
+     "fundamental_total": 39.4,
+     "weather_adj_pts": 0,
+     "over_win_pct": 49.8,
+     "under_win_pct": 50.2,
+     "over_fair_odds": 101,
+     "under_fair_odds": -101,
+     "lean": "None (coin flip)",
+     "verdict": "PASS"
+    },
+    "alt_cushion": null,
+    "jerome": null,
+    "weather": "Neutral: cool, light wind, dry. No total adjustment."
+   },
+   {
+    "game_id": "nfl-chi-buf",
+    "game": "CHI @ BUF",
+    "book_total": 55.5,
+    "book_odds": {
+     "DK": {
+      "over": -116,
+      "under": -103
+     },
+     "FD": {
+      "over": -114,
+      "under": -106
+     }
+    },
+    "betting_bot": {
+     "proj_total": 53.8,
+     "fundamental_total": 52.1,
+     "weather_adj_pts": -1,
+     "over_win_pct": 43.6,
+     "under_win_pct": 56.4,
+     "over_fair_odds": 129,
+     "under_fair_odds": -129,
+     "lean": "Under",
+     "verdict": "PASS"
+    },
+    "alt_cushion": {
+     "line": "Under 59.5",
+     "model_hit_pct": 70.6,
+     "model_fair_odds": -240,
+     "price": "model-only, unpriced - check live book price"
+    },
+    "jerome": null,
+    "weather": "Mild negative for passing efficiency late (gusts 20+ mph, possible flurries): -1.0 pt on fundamental total."
+   }
+  ],
+  "betting_bot_skill_projections": [
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "QB",
+    "player": "Josh Allen",
+    "status": "Active",
+    "proj": "242.3 pass yds · 19.5 comp · 30.5 pass att · 7.5 rush att · 39.9 rush yds",
+    "lines": "pass yds 256.5 · comp 20.5 · pass att 30.5 · rush att 8.5 · rush yds 40.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "RB",
+    "player": "James Cook III",
+    "status": "Active",
+    "proj": "19.0 rush att · 98.7 rush yds · 2.0 tgt · 1.4 rec · 12.6 rec yds · 111.3 rush+rec yds",
+    "lines": "rush att 18.5 · rush yds 92.5 · rec 1.5 · rec yds 10.5 · rush+rec yds 107.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "WR",
+    "player": "DJ Moore",
+    "status": "Active",
+    "proj": "7.0 tgt · 4.6 rec · 63.3 rec yds",
+    "lines": "rec 4.5 · rec yds 60.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "WR",
+    "player": "Khalil Shakir",
+    "status": "Active",
+    "proj": "6.5 tgt · 4.7 rec · 61.5 rec yds",
+    "lines": "rec 4.5 · rec yds 58.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "TE",
+    "player": "Dalton Kincaid",
+    "status": "Active",
+    "proj": "4.5 tgt · 3.4 rec · 45.6 rec yds",
+    "lines": "rec 3.5 · rec yds 43.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "WR",
+    "player": "Keon Coleman",
+    "status": "Active",
+    "proj": "3.5 tgt · 2.1 rec · 27.2 rec yds",
+    "lines": "rec 1.5 · rec yds 17.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "RB",
+    "player": "Ty Johnson",
+    "status": "Active",
+    "proj": "1.0 rush att · 3.7 rush yds · 2.5 tgt · 2.2 rec · 22.5 rec yds · 26.3 rush+rec yds",
+    "lines": "rush yds 0.5 · rec 1.5 · rec yds 15.5 · rush+rec yds 20.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "TE",
+    "player": "Dawson Knox",
+    "status": "Active",
+    "proj": "2.2 tgt · 1.4 rec · 12.7 rec yds",
+    "lines": "rec 1.5 · rec yds 11.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "RB",
+    "player": "Ray Davis",
+    "status": "Active",
+    "proj": "2.0 rush att · 7.8 rush yds · 0.5 tgt · 0.3 rec · 3.6 rec yds · 11.5 rush+rec yds",
+    "lines": "rush yds 2.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "WR",
+    "player": "Tyrell Shavers",
+    "status": "Active",
+    "proj": "1.5 tgt · 0.8 rec · 9.3 rec yds",
+    "lines": "rec 0.5 · rec yds 6.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "BUF",
+    "pos": "TE",
+    "player": "Jackson Hawes",
+    "status": "Active",
+    "proj": "1.0 tgt · 0.6 rec · 6.3 rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "QB",
+    "player": "Caleb Williams",
+    "status": "Active",
+    "proj": "252.4 pass yds · 21.4 comp · 33.5 pass att · 4.5 rush att · 19.6 rush yds",
+    "lines": "pass yds 254.5 · comp 21.5 · pass att 34.5 · rush att 3.5 · rush yds 17.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "WR",
+    "player": "Rome Odunze",
+    "status": "Active",
+    "proj": "7.0 tgt · 4.6 rec · 72.3 rec yds",
+    "lines": "rec 4.5 · rec yds 64.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "RB",
+    "player": "D'Andre Swift",
+    "status": "Active",
+    "proj": "12.0 rush att · 46.9 rush yds · 3.0 tgt · 2.4 rec · 20.1 rec yds · 67.0 rush+rec yds",
+    "lines": "rush att 10.5 · rush yds 47.5 · rec 2.5 · rec yds 18.5 · rush+rec yds 70.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "WR",
+    "player": "Luther Burden III",
+    "status": "Active",
+    "proj": "7.0 tgt · 4.9 rec · 61.0 rec yds",
+    "lines": "rec 4.5 · rec yds 61.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "RB",
+    "player": "Kyle Monangai",
+    "status": "Active",
+    "proj": "9.5 rush att · 42.6 rush yds · 1.3 tgt · 0.9 rec · 9.2 rec yds · 51.8 rush+rec yds",
+    "lines": "rush att 9.5 · rush yds 39.5 · rec 1.5 · rec yds 7.5 · rush+rec yds 53.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "WR",
+    "player": "Kalif Raymond",
+    "status": "Active",
+    "proj": "5.5 tgt · 3.8 rec · 35.1 rec yds",
+    "lines": "rec 3.5 · rec yds 28.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "TE",
+    "player": "Sam Roush",
+    "status": "Active",
+    "proj": "3.5 tgt · 2.5 rec · 27.3 rec yds",
+    "lines": "rec 2.5 · rec yds 23.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "WR",
+    "player": "Zavion Thomas",
+    "status": "Active",
+    "proj": "2.0 tgt · 1.4 rec · 16.7 rec yds",
+    "lines": "rec 1.5 · rec yds 8.5"
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "RB",
+    "player": "Salvon Ahmed",
+    "status": "Active",
+    "proj": "2.0 rush att · 10.7 rush yds · 0.3 tgt · 0.2 rec · 2.2 rec yds · 12.8 rush+rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "RB",
+    "player": "Roschon Johnson",
+    "status": "Active",
+    "proj": "1.0 rush att · 3.9 rush yds · 0.5 tgt · 0.4 rec · 3.7 rec yds · 7.6 rush+rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-chi-buf",
+    "team": "CHI",
+    "pos": "TE",
+    "player": "Qadir Ismail",
+    "status": "Active",
+    "proj": "1.0 tgt · 0.6 rec · 6.8 rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "QB",
+    "player": "Joe Milton III",
+    "status": "Active",
+    "proj": "183.5 pass yds · 19.5 comp · 30.5 pass att · 4.5 rush att · 17.4 rush yds",
+    "lines": "pass yds 170.5 · comp 16.5 · pass att 29.5 · rush att 4.5 · rush yds 19.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "WR",
+    "player": "DeVonta Smith",
+    "status": "Active",
+    "proj": "8.5 tgt · 5.0 rec · 59.5 rec yds",
+    "lines": "rec 4.5 · rec yds 62.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "RB",
+    "player": "Saquon Barkley",
+    "status": "Active",
+    "proj": "12.0 rush att · 48.1 rush yds · 1.2 tgt · 0.8 rec · 6.4 rec yds · 54.5 rush+rec yds",
+    "lines": "rush att 12.5 · rush yds 44.5 · rec 1.5 · rec yds 5.5 · rush+rec yds 53.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "WR",
+    "player": "Makai Lemon",
+    "status": "Active",
+    "proj": "6.0 tgt · 4.2 rec · 34.0 rec yds",
+    "lines": "rec 3.5 · rec yds 27.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "TE",
+    "player": "Zach Ertz",
+    "status": "Active",
+    "proj": "4.5 tgt · 2.7 rec · 22.4 rec yds",
+    "lines": "rec 1.5 · rec yds 10.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "WR",
+    "player": "Elijah Moore",
+    "status": "Active",
+    "proj": "2.5 tgt · 1.6 rec · 16.2 rec yds",
+    "lines": "rec 1.5 · rec yds 10.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "TE",
+    "player": "Eli Stowers",
+    "status": "Active",
+    "proj": "2.5 tgt · 1.5 rec · 15.8 rec yds",
+    "lines": "rec 1.5 · rec yds 12.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "RB",
+    "player": "Will Shipley",
+    "status": "Active",
+    "proj": "3.0 rush att · 10.2 rush yds · 1.0 tgt · 0.6 rec · 5.0 rec yds · 15.2 rush+rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "RB",
+    "player": "Tank Bigsby",
+    "status": "Active",
+    "proj": "2.5 rush att · 8.1 rush yds · 0.3 tgt · 0.2 rec · 1.7 rec yds · 9.8 rush+rec yds",
+    "lines": "rush yds 7.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "WR",
+    "player": "Britain Covey",
+    "status": "Active",
+    "proj": "1.0 tgt · 0.8 rec · 6.4 rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "TE",
+    "player": "Johnny Mundt",
+    "status": "Active",
+    "proj": "1.0 tgt · 0.7 rec · 5.3 rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "RB",
+    "player": "AJ Dillon",
+    "status": "Active",
+    "proj": "1.0 rush att · 3.1 rush yds · 0.3 tgt · 0.2 rec · 1.9 rec yds · 5.0 rush+rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "TE",
+    "player": "Grant Calcaterra",
+    "status": "Active",
+    "proj": "0.5 tgt · 0.3 rec · 3.1 rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "PHI",
+    "pos": "QB",
+    "player": "Tanner McKee",
+    "status": "Active",
+    "proj": "2.7 pass yds · 0.3 comp · 0.5 pass att",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "QB",
+    "player": "Sam Darnold",
+    "status": "Active",
+    "proj": "196.1 pass yds · 16.3 comp · 25.5 pass att · 1.5 rush att · 9.2 rush yds",
+    "lines": "pass yds 213.5 · comp 17.5 · pass att 26.5 · rush yds 5.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "WR",
+    "player": "Jaxon Smith-Njigba",
+    "status": "Active",
+    "proj": "9.0 tgt · 6.6 rec · 106.7 rec yds",
+    "lines": "rec 6.5 · rec yds 104.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "RB",
+    "player": "Zach Charbonnet",
+    "status": "Questionable",
+    "proj": "17.5 rush att · 74.9 rush yds · 2.0 tgt · 1.6 rec · 12.7 rec yds · 87.5 rush+rec yds",
+    "lines": "rush att 17.5 · rush yds 71.5 · rec 2.5 · rec yds 11.5 · rush+rec yds 88.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "RB",
+    "player": "Emanuel Wilson",
+    "status": "Active",
+    "proj": "10.5 rush att · 43.2 rush yds · 1.0 tgt · 0.7 rec · 7.5 rec yds · 50.8 rush+rec yds",
+    "lines": "rush att 9.5 · rush yds 38.5 · rec 0.5 · rec yds 2.5 · rush+rec yds 46.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "TE",
+    "player": "AJ Barner",
+    "status": "Active",
+    "proj": "3.5 tgt · 2.2 rec · 21.5 rec yds",
+    "lines": "rec 2.5 · rec yds 19.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "WR",
+    "player": "Cooper Kupp",
+    "status": "Active",
+    "proj": "2.5 tgt · 1.7 rec · 19.6 rec yds",
+    "lines": "rec 1.5 · rec yds 15.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "WR",
+    "player": "Rashid Shaheed",
+    "status": "Active",
+    "proj": "2.5 tgt · 1.4 rec · 15.3 rec yds",
+    "lines": "rec 1.5 · rec yds 17.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "WR",
+    "player": "Tory Horton",
+    "status": "Active",
+    "proj": "1.5 tgt · 0.8 rec · 10.1 rec yds",
+    "lines": "rec 0.5 · rec yds 0.5"
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "RB",
+    "player": "Velus Jones Jr.",
+    "status": "Active",
+    "proj": "1.5 rush att · 5.4 rush yds · 0.3 tgt · 0.2 rec · 2.1 rec yds · 7.5 rush+rec yds",
+    "lines": null
+   },
+   {
+    "gid": "nfl-sea-phi",
+    "team": "SEA",
+    "pos": "TE",
+    "player": "Eric Saubert",
+    "status": "Active",
+    "proj": "0.7 tgt · 0.4 rec · 4.5 rec yds",
+    "lines": null
+   }
+  ]
+ },
  "prelock_status": {
-  "generated_et": "Sat Dec 19 2026 9:40 AM ET",
+  "generated_et": "Sat Dec 19 2026 9:41 AM ET",
   "sources": [
    {
     "source": "nhl_schedule",

@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-26",
- "updated_at_et": "Sat Dec 26 2026 9:55 PM ET",
- "updated_at_iso": "2026-12-26T21:55:49-05:00",
+ "updated_at_et": "Sat Dec 26 2026 10:11 PM ET",
+ "updated_at_iso": "2026-12-26T22:11:14-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -20,8 +20,8 @@
  },
  "counts": {
   "biggest_leans": 167,
-  "nhl_1p_over_1_5_remaining": 5,
-  "nhl_1p_over_1_5_final": 6,
+  "nhl_1p_over_1_5_remaining": 4,
+  "nhl_1p_over_1_5_final": 7,
   "games": 26,
   "rows": 182,
   "by_sport": {
@@ -72,7 +72,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "spread",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -167,7 +167,7 @@
    "note": "Biggest Lean",
    "alt_milestone_line": false,
    "rank": 2,
-   "rank_by_edge_vs_book": 28
+   "rank_by_edge_vs_book": 27
   },
   {
    "id": "NBA-bot-pts-jamalsheadunder153pmtorontoraptorsorland",
@@ -284,7 +284,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -432,7 +432,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 7,
-   "rank_by_edge_vs_book": 52
+   "rank_by_edge_vs_book": 53
   },
   {
    "id": "NBA-bot-pts-allengravesunder153pmtorontoraptorsorlan",
@@ -496,7 +496,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -644,7 +644,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 11,
-   "rank_by_edge_vs_book": 44
+   "rank_by_edge_vs_book": 45
   },
   {
    "id": "NHL-bot-pts-mitchmarnerover05pointsvegasgoldenknight",
@@ -655,7 +655,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -761,7 +761,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -814,7 +814,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -962,7 +962,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 17,
-   "rank_by_edge_vs_book": 51
+   "rank_by_edge_vs_book": 52
   },
   {
    "id": "NBA-bot-pts-keatonwaglerunder45rebmemphisgrizzlieslo",
@@ -1079,7 +1079,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -1397,7 +1397,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -1556,7 +1556,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -1651,7 +1651,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 30,
-   "rank_by_edge_vs_book": 42
+   "rank_by_edge_vs_book": 43
   },
   {
    "id": "NHL-bot-pts-lucacagnoniunder05pointsvegasgoldenknigh",
@@ -1662,7 +1662,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -2075,7 +2075,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 38,
-   "rank_by_edge_vs_book": 53
+   "rank_by_edge_vs_book": 54
   },
   {
    "id": "NHL-bot-pts-linuskarlssonunder05pointsvancouvercanuc",
@@ -2086,7 +2086,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -2128,7 +2128,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 39,
-   "rank_by_edge_vs_book": 54
+   "rank_by_edge_vs_book": 55
   },
   {
    "id": "NHL-bot-pts-alexovechkinunder05pointscolumbusbluejac",
@@ -2870,7 +2870,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 53,
-   "rank_by_edge_vs_book": 46
+   "rank_by_edge_vs_book": 47
   },
   {
    "id": "NHL-bot-pts-olenzellwegerunder15sognewjerseydevilsbu",
@@ -2987,7 +2987,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3093,7 +3093,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3188,7 +3188,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 59,
-   "rank_by_edge_vs_book": 43
+   "rank_by_edge_vs_book": 44
   },
   {
    "id": "NHL-bot-pts-seanmonahanunder05pointscolumbusbluejack",
@@ -3358,7 +3358,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3464,7 +3464,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3570,7 +3570,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3623,7 +3623,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3676,7 +3676,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3771,7 +3771,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 70,
-   "rank_by_edge_vs_book": 34
+   "rank_by_edge_vs_book": 33
   },
   {
    "id": "NHL-bot-pts-matthewtkachukover05pointstampabaylightn",
@@ -3835,7 +3835,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4036,7 +4036,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 75,
-   "rank_by_edge_vs_book": 29
+   "rank_by_edge_vs_book": 28
   },
   {
    "id": "NBA-bot-pts-jaylenwellsover25rebmemphisgrizzlieslosa",
@@ -4089,7 +4089,7 @@
    "note": "Play down to 2+ REB (Model 83.9%, fair −521) · alt price not posted, check book",
    "alt_milestone_line": false,
    "rank": 76,
-   "rank_by_edge_vs_book": 32
+   "rank_by_edge_vs_book": 31
   },
   {
    "id": "NHL-bot-pts-dawsonmercerunder05pointswinnipegjetsmin",
@@ -4206,7 +4206,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4259,7 +4259,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "moneyline",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4354,7 +4354,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 81,
-   "rank_by_edge_vs_book": 33
+   "rank_by_edge_vs_book": 32
   },
   {
    "id": "NHL-bot-pts-kyleconnorover25sogwinnipegjetsminnesota",
@@ -4471,7 +4471,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "spread",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "FanDuel",
     "abbr": "FD",
@@ -4619,7 +4619,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 86,
-   "rank_by_edge_vs_book": 45
+   "rank_by_edge_vs_book": 46
   },
   {
    "id": "NHL-bot-sp-vancouvercanucks15vancouvercanuckscalgar",
@@ -4630,7 +4630,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "spread",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4672,7 +4672,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 87,
-   "rank_by_edge_vs_book": 48
+   "rank_by_edge_vs_book": 49
   },
   {
    "id": "NBA-bot-pts-donovanclinganover15astportlandtrailblaz",
@@ -4895,7 +4895,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4990,7 +4990,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 93,
-   "rank_by_edge_vs_book": 47
+   "rank_by_edge_vs_book": 48
   },
   {
    "id": "NHL-bot-pts-zachwerenskiover25sogcolumbusbluejackets",
@@ -5160,7 +5160,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "spread",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -5213,7 +5213,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "moneyline",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -5637,7 +5637,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "moneyline",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -5997,7 +5997,7 @@
    "note": "Play down to 5+ AST (Model 75.2%, fair −303) · alt price not posted, check book",
    "alt_milestone_line": false,
    "rank": 112,
-   "rank_by_edge_vs_book": 31
+   "rank_by_edge_vs_book": 30
   },
   {
    "id": "NHL-bot-pts-jonathanmarchessaultover15sogdetroitredw",
@@ -6273,7 +6273,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -6739,7 +6739,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 126,
-   "rank_by_edge_vs_book": 49
+   "rank_by_edge_vs_book": 50
   },
   {
    "id": "NHL-bot-pts-joshdoanunder25sognewjerseydevilsbuffalo",
@@ -7545,7 +7545,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -7598,7 +7598,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -7757,7 +7757,7 @@
    "game": "Vancouver Canucks @ Calgary Flames",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -7810,7 +7810,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -8223,7 +8223,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 154,
-   "rank_by_edge_vs_book": 50
+   "rank_by_edge_vs_book": 51
   },
   {
    "id": "NHL-bot-sp-columbusbluejackets15columbusbluejackets",
@@ -8340,7 +8340,7 @@
    "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -8605,7 +8605,7 @@
    "game": "Vegas Golden Knights @ San Jose Sharks",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -8658,7 +8658,7 @@
    "game": "Toronto Maple Leafs @ Montreal Canadiens",
    "market": "player_prop",
    "source": "Betting Bot Model · Confirm Goalie",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -8756,48 +8756,6 @@
    "rank_by_edge_vs_book": 137
   },
   {
-   "id": "P1-nhl-mammoth-los-angeles-kings",
-   "sport": "NHL",
-   "game_id": "nhl-mammoth-los-angeles-kings",
-   "pick": "Utah Mammoth @ Los Angeles Kings 1P Over 1.5",
-   "line": "1P Over 1.5",
-   "game": "Utah Mammoth @ Los Angeles Kings",
-   "market": "nhl_1p_over_1_5",
-   "source": "NHL 1st Period Over 1.5",
-   "game_status": "scheduled",
-   "book": {
-    "name": "Consensus",
-    "abbr": "Cons",
-    "odds": -130,
-    "implied_pct": 56.5,
-    "best_odds": -128,
-    "best_book": "FanDuel"
-   },
-   "betting_bot": {
-    "proj": 2.01,
-    "win_pct": 59.7,
-    "fair_odds": -148,
-    "ev_pct": null,
-    "edge_vs_book_pct": 3.2
-   },
-   "jerome": {
-    "proj": null,
-    "win_pct": null,
-    "fair_odds": null,
-    "grade": null,
-    "source": null,
-    "edge_vs_book_pct": null
-   },
-   "best_model_win_pct": 59.7,
-   "best_edge_vs_book_pct": 3.2,
-   "straight_bet": true,
-   "parlay_leg": false,
-   "note": null,
-   "alt_milestone_line": false,
-   "rank": 165,
-   "rank_by_edge_vs_book": 27
-  },
-  {
    "id": "P1-nhl-jackets-washington-capitals",
    "sport": "NHL",
    "game_id": "nhl-jackets-washington-capitals",
@@ -8836,25 +8794,25 @@
    "parlay_leg": false,
    "note": null,
    "alt_milestone_line": false,
-   "rank": 166,
-   "rank_by_edge_vs_book": 30
+   "rank": 165,
+   "rank_by_edge_vs_book": 29
   },
   {
-   "id": "P1-nhl-knights-san-jose-sharks",
+   "id": "P1-nhl-mammoth-los-angeles-kings",
    "sport": "NHL",
-   "game_id": "nhl-knights-san-jose-sharks",
-   "pick": "Vegas Golden Knights @ San Jose Sharks 1P Over 1.5",
+   "game_id": "nhl-mammoth-los-angeles-kings",
+   "pick": "Utah Mammoth @ Los Angeles Kings 1P Over 1.5",
    "line": "1P Over 1.5",
-   "game": "Vegas Golden Knights @ San Jose Sharks",
+   "game": "Utah Mammoth @ Los Angeles Kings",
    "market": "nhl_1p_over_1_5",
    "source": "NHL 1st Period Over 1.5",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "Consensus",
     "abbr": "Cons",
-    "odds": -145,
-    "implied_pct": 59.2,
-    "best_odds": -140,
+    "odds": -135,
+    "implied_pct": 57.4,
+    "best_odds": -130,
     "best_book": "FanDuel"
    },
    "betting_bot": {
@@ -8862,7 +8820,7 @@
     "win_pct": 59.7,
     "fair_odds": -148,
     "ev_pct": null,
-    "edge_vs_book_pct": 0.5
+    "edge_vs_book_pct": 2.3
    },
    "jerome": {
     "proj": null,
@@ -8873,54 +8831,59 @@
     "edge_vs_book_pct": null
    },
    "best_model_win_pct": 59.7,
-   "best_edge_vs_book_pct": 0.5,
+   "best_edge_vs_book_pct": 2.3,
+   "straight_bet": true,
+   "parlay_leg": false,
+   "note": null,
+   "alt_milestone_line": false,
+   "rank": 166,
+   "rank_by_edge_vs_book": 34
+  },
+  {
+   "id": "P1-nhl-knights-san-jose-sharks",
+   "sport": "NHL",
+   "game_id": "nhl-knights-san-jose-sharks",
+   "pick": "Vegas Golden Knights @ San Jose Sharks 1P Over 1.5",
+   "line": "1P Over 1.5",
+   "game": "Vegas Golden Knights @ San Jose Sharks",
+   "market": "nhl_1p_over_1_5",
+   "source": "NHL 1st Period Over 1.5",
+   "game_status": "in_progress",
+   "book": {
+    "name": "Consensus",
+    "abbr": "Cons",
+    "odds": -141,
+    "implied_pct": 58.5,
+    "best_odds": -140,
+    "best_book": "FanDuel"
+   },
+   "betting_bot": {
+    "proj": 2.01,
+    "win_pct": 59.7,
+    "fair_odds": -148,
+    "ev_pct": null,
+    "edge_vs_book_pct": 1.2
+   },
+   "jerome": {
+    "proj": null,
+    "win_pct": null,
+    "fair_odds": null,
+    "grade": null,
+    "source": null,
+    "edge_vs_book_pct": null
+   },
+   "best_model_win_pct": 59.7,
+   "best_edge_vs_book_pct": 1.2,
    "straight_bet": true,
    "parlay_leg": false,
    "note": null,
    "alt_milestone_line": false,
    "rank": 167,
-   "rank_by_edge_vs_book": 55
+   "rank_by_edge_vs_book": 42
   }
  ],
  "nhl_1p_over_1_5": {
   "remaining": [
-   {
-    "game_id": "nhl-mammoth-los-angeles-kings",
-    "away": "Utah Mammoth",
-    "home": "Los Angeles Kings",
-    "matchup": "Utah Mammoth @ Los Angeles Kings",
-    "start_et": "10:00 PM ET",
-    "status": "scheduled",
-    "final_score": null,
-    "book": {
-     "name": "Consensus",
-     "odds": -130,
-     "implied_pct": 56.5,
-     "best_odds": -128,
-     "best_book": "FanDuel",
-     "books": {
-      "DraftKings": -135,
-      "FanDuel": -128,
-      "BetRivers": -143,
-      "BetMGM": -130
-     },
-     "source": "Action Network live"
-    },
-    "betting_bot": {
-     "proj_1p_goals": 2.01,
-     "proj_1p_away": 0.99,
-     "proj_1p_home": 1.02,
-     "win_pct": 59.7,
-     "fair_odds": -148,
-     "edge_vs_book_pct": 3.2
-    },
-    "jerome": {
-     "win_pct": null,
-     "fair_odds": null,
-     "source": null,
-     "edge_vs_book_pct": null
-    }
-   },
    {
     "game_id": "nhl-jackets-washington-capitals",
     "away": "Columbus Blue Jackets",
@@ -8958,24 +8921,61 @@
     }
    },
    {
+    "game_id": "nhl-mammoth-los-angeles-kings",
+    "away": "Utah Mammoth",
+    "home": "Los Angeles Kings",
+    "matchup": "Utah Mammoth @ Los Angeles Kings",
+    "start_et": "10:00 PM ET",
+    "status": "in_progress",
+    "final_score": null,
+    "book": {
+     "name": "Consensus",
+     "odds": -135,
+     "implied_pct": 57.4,
+     "best_odds": -130,
+     "best_book": "FanDuel",
+     "books": {
+      "DraftKings": -140,
+      "FanDuel": -130,
+      "BetRivers": -143,
+      "BetMGM": -130
+     },
+     "source": "Action Network live"
+    },
+    "betting_bot": {
+     "proj_1p_goals": 2.01,
+     "proj_1p_away": 0.99,
+     "proj_1p_home": 1.02,
+     "win_pct": 59.7,
+     "fair_odds": -148,
+     "edge_vs_book_pct": 2.3
+    },
+    "jerome": {
+     "win_pct": null,
+     "fair_odds": null,
+     "source": null,
+     "edge_vs_book_pct": null
+    }
+   },
+   {
     "game_id": "nhl-knights-san-jose-sharks",
     "away": "Vegas Golden Knights",
     "home": "San Jose Sharks",
     "matchup": "Vegas Golden Knights @ San Jose Sharks",
     "start_et": "10:00 PM ET",
-    "status": "scheduled",
+    "status": "in_progress",
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -145,
-     "implied_pct": 59.2,
+     "odds": -141,
+     "implied_pct": 58.5,
      "best_odds": -140,
      "best_book": "FanDuel",
      "books": {
       "DraftKings": -145,
       "FanDuel": -140,
       "BetRivers": -148,
-      "BetMGM": -155
+      "BetMGM": -150
      },
      "source": "Action Network live"
     },
@@ -8985,7 +8985,7 @@
      "proj_1p_home": 0.88,
      "win_pct": 59.7,
      "fair_odds": -148,
-     "edge_vs_book_pct": 0.5
+     "edge_vs_book_pct": 1.2
     },
     "jerome": {
      "win_pct": null,
@@ -9000,12 +9000,12 @@
     "home": "Calgary Flames",
     "matchup": "Vancouver Canucks @ Calgary Flames",
     "start_et": "10:00 PM ET",
-    "status": "scheduled",
+    "status": "in_progress",
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -150,
-     "implied_pct": 60.0,
+     "odds": -152,
+     "implied_pct": 60.3,
      "best_odds": -148,
      "best_book": "FanDuel",
      "books": {
@@ -9022,44 +9022,7 @@
      "proj_1p_home": 1.09,
      "win_pct": 59.4,
      "fair_odds": -146,
-     "edge_vs_book_pct": -0.6
-    },
-    "jerome": {
-     "win_pct": null,
-     "fair_odds": null,
-     "source": null,
-     "edge_vs_book_pct": null
-    }
-   },
-   {
-    "game_id": "nhl-leafs-montreal-canadiens",
-    "away": "Toronto Maple Leafs",
-    "home": "Montreal Canadiens",
-    "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
-    "start_et": "7:00 PM ET",
-    "status": "in_progress",
-    "final_score": null,
-    "book": {
-     "name": "Consensus",
-     "odds": -134,
-     "implied_pct": 57.3,
-     "best_odds": -130,
-     "best_book": "BetMGM",
-     "books": {
-      "DraftKings": -135,
-      "FanDuel": -134,
-      "BetRivers": -139,
-      "BetMGM": -130
-     },
-     "source": "Action Network live"
-    },
-    "betting_bot": {
-     "proj_1p_goals": 1.88,
-     "proj_1p_away": 0.85,
-     "proj_1p_home": 1.03,
-     "win_pct": 56.1,
-     "fair_odds": -128,
-     "edge_vs_book_pct": -1.2
+     "edge_vs_book_pct": -0.9
     },
     "jerome": {
      "win_pct": null,
@@ -9231,6 +9194,38 @@
     }
    },
    {
+    "game_id": "nhl-leafs-montreal-canadiens",
+    "away": "Toronto Maple Leafs",
+    "home": "Montreal Canadiens",
+    "matchup": "Toronto Maple Leafs @ Montreal Canadiens",
+    "start_et": "7:00 PM ET",
+    "status": "final",
+    "final_score": null,
+    "book": {
+     "name": "Consensus",
+     "odds": -132,
+     "implied_pct": 56.9,
+     "best_odds": -130,
+     "best_book": "DK",
+     "books": {},
+     "source": "Action Network 5:18 PM ET snapshot"
+    },
+    "betting_bot": {
+     "proj_1p_goals": 1.88,
+     "proj_1p_away": 0.85,
+     "proj_1p_home": 1.03,
+     "win_pct": 56.1,
+     "fair_odds": -128,
+     "edge_vs_book_pct": -0.8
+    },
+    "jerome": {
+     "win_pct": null,
+     "fair_odds": null,
+     "source": null,
+     "edge_vs_book_pct": null
+    }
+   },
+   {
     "game_id": "nhl-devils-buffalo-sabres",
     "away": "New Jersey Devils",
     "home": "Buffalo Sabres",
@@ -9263,7 +9258,7 @@
     }
    }
   ],
-  "pulled_at_et": "Sat Dec 26 2026 9:55 PM ET"
+  "pulled_at_et": "Sat Dec 26 2026 10:11 PM ET"
  },
  "sports": {
   "NBA": {
@@ -18440,17 +18435,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 305,
-        "implied_pct": 24.7,
+        "odds": 302,
+        "implied_pct": 24.9,
         "snapshot_odds": 280,
-        "best_odds": 311,
-        "best_book": "DraftKings"
+        "best_odds": 330,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 28.4,
         "fair_odds": 252,
         "verdict": "PASS",
-        "edge_vs_book_pct": 3.7
+        "edge_vs_book_pct": 3.5
        },
        "jerome": {
         "win_pct": null,
@@ -18465,18 +18460,18 @@
        "pick": "Memphis Grizzlies -8.5",
        "line": -8.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -117,
-        "implied_pct": 53.9,
+        "name": "DraftKings",
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -112,
-        "best_odds": -117,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 47.8,
         "fair_odds": 109,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.1
+        "edge_vs_book_pct": -5.0
        },
        "jerome": {
         "win_pct": null,
@@ -18491,18 +18486,18 @@
        "pick": "Los Angeles Clippers +8.5",
        "line": 8.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "name": "FanDuel",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -106,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 52.2,
         "fair_odds": -109,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.7
+        "edge_vs_book_pct": 1.0
        },
        "jerome": {
         "win_pct": null,
@@ -18761,7 +18756,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -18812,7 +18807,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -18965,7 +18960,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19016,7 +19011,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19067,7 +19062,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19118,7 +19113,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19322,7 +19317,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19628,7 +19623,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19781,7 +19776,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -19883,7 +19878,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -20138,7 +20133,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -20801,7 +20796,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -20852,7 +20847,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -20954,7 +20949,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21005,7 +21000,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21107,7 +21102,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21158,7 +21153,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21209,7 +21204,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21311,7 +21306,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21464,7 +21459,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21515,7 +21510,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21668,7 +21663,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "FanDuel",
       "abbr": "FD",
@@ -21770,7 +21765,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -21821,7 +21816,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -22178,7 +22173,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -22229,7 +22224,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -22331,7 +22326,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -22688,7 +22683,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -23300,7 +23295,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -23351,7 +23346,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -23453,7 +23448,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -23504,7 +23499,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -23912,7 +23907,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24065,7 +24060,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24116,7 +24111,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24271,7 +24266,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24322,7 +24317,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24424,7 +24419,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24526,7 +24521,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24577,7 +24572,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24679,7 +24674,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24832,7 +24827,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24883,7 +24878,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24934,7 +24929,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -24985,7 +24980,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25189,7 +25184,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25344,7 +25339,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25395,7 +25390,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25497,7 +25492,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25599,7 +25594,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25701,7 +25696,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25854,7 +25849,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25905,7 +25900,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -25956,7 +25951,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26007,7 +26002,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26109,7 +26104,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26211,7 +26206,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26262,7 +26257,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26313,7 +26308,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26466,7 +26461,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26721,7 +26716,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26874,7 +26869,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -26976,7 +26971,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -27231,7 +27226,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -27792,7 +27787,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -27843,7 +27838,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -27945,7 +27940,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -27996,7 +27991,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28098,7 +28093,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28149,7 +28144,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28200,7 +28195,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28302,7 +28297,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28455,7 +28450,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -28659,7 +28654,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -29373,7 +29368,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -29985,7 +29980,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30036,7 +30031,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30138,7 +30133,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30189,7 +30184,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30546,7 +30541,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30699,7 +30694,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30750,7 +30745,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "player_prop",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -30803,7 +30798,7 @@
      "game": "Utah Mammoth @ Los Angeles Kings",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -31160,7 +31155,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -31211,7 +31206,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "FanDuel",
       "abbr": "FD",
@@ -31262,7 +31257,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -31313,7 +31308,7 @@
      "game": "Toronto Maple Leafs @ Montreal Canadiens",
      "market": "spread",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -31364,7 +31359,7 @@
      "game": "Vegas Golden Knights @ San Jose Sharks",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -31415,7 +31410,7 @@
      "game": "Vancouver Canucks @ Calgary Flames",
      "market": "moneyline",
      "source": "Betting Bot Model · Confirm Goalie",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -33972,7 +33967,7 @@
      "away": "Toronto Maple Leafs",
      "home": "Montreal Canadiens",
      "start_et": "7:00 PM ET",
-     "status": "in_progress",
+     "status": "final",
      "neutral_site": false,
      "venue": "Centre Bell",
      "final_score": null,
@@ -35416,7 +35411,7 @@
      "away": "Vancouver Canucks",
      "home": "Calgary Flames",
      "start_et": "10:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": "Scotiabank Saddledome",
      "final_score": null,
@@ -35439,18 +35434,18 @@
        "pick": "Vancouver Canucks ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 150,
-        "implied_pct": 40.0,
+        "name": "FanDuel",
+        "odds": 152,
+        "implied_pct": 39.7,
         "snapshot_odds": 152,
-        "best_odds": 150,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 38,
         "fair_odds": 163,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.0
+        "edge_vs_book_pct": -1.7
        },
        "jerome": {
         "win_pct": null,
@@ -35465,12 +35460,12 @@
        "pick": "Calgary Flames ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -180,
         "implied_pct": 64.3,
         "snapshot_odds": -180,
-        "best_odds": -180,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 62,
@@ -35491,18 +35486,18 @@
        "pick": "Vancouver Canucks +1.5",
        "line": 1.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -165,
-        "implied_pct": 62.3,
+        "name": "DraftKings",
+        "odds": -162,
+        "implied_pct": 61.8,
         "snapshot_odds": -162,
-        "best_odds": -160,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 62.5,
         "fair_odds": -167,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.2
+        "edge_vs_book_pct": 0.7
        },
        "jerome": {
         "win_pct": null,
@@ -35517,18 +35512,18 @@
        "pick": "Calgary Flames -1.5",
        "line": -1.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 135,
-        "implied_pct": 42.6,
+        "name": "FanDuel",
+        "odds": 138,
+        "implied_pct": 42.0,
         "snapshot_odds": 138,
-        "best_odds": 138,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 37.5,
         "fair_odds": 167,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.1
+        "edge_vs_book_pct": -4.5
        },
        "jerome": {
         "win_pct": null,
@@ -35543,18 +35538,18 @@
        "pick": "Vancouver Canucks @ Calgary Flames Over 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "name": "DraftKings",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -105,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 49.5,
         "fair_odds": 102,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.9
+        "edge_vs_book_pct": -1.7
        },
        "jerome": {
         "win_pct": null,
@@ -35570,12 +35565,12 @@
        "pick": "Vancouver Canucks @ Calgary Flames Under 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "FanDuel",
         "odds": -110,
         "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -105,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 50.5,
@@ -35919,7 +35914,7 @@
      "away": "Utah Mammoth",
      "home": "Los Angeles Kings",
      "start_et": "10:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": "Crypto.com Arena",
      "final_score": null,
@@ -35942,18 +35937,18 @@
        "pick": "Utah Mammoth ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -120,
-        "implied_pct": 54.5,
+        "name": "DraftKings",
+        "odds": -122,
+        "implied_pct": 55.0,
         "snapshot_odds": -122,
-        "best_odds": -120,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 51.1,
         "fair_odds": -104,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.4
+        "edge_vs_book_pct": -3.9
        },
        "jerome": {
         "win_pct": null,
@@ -35968,18 +35963,18 @@
        "pick": "Los Angeles Kings ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -100,
-        "implied_pct": 50.0,
+        "name": "FanDuel",
+        "odds": 105,
+        "implied_pct": 48.8,
         "snapshot_odds": 105,
-        "best_odds": 104,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 48.9,
         "fair_odds": 104,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.1
+        "edge_vs_book_pct": 0.1
        },
        "jerome": {
         "win_pct": null,
@@ -35994,18 +35989,18 @@
        "pick": "Utah Mammoth -1.5",
        "line": -1.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 200,
-        "implied_pct": 33.3,
+        "name": "DraftKings",
+        "odds": 205,
+        "implied_pct": 32.8,
         "snapshot_odds": 205,
-        "best_odds": 205,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 28.5,
         "fair_odds": 251,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.8
+        "edge_vs_book_pct": -4.3
        },
        "jerome": {
         "win_pct": null,
@@ -36020,12 +36015,12 @@
        "pick": "Los Angeles Kings +1.5",
        "line": 1.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -250,
         "implied_pct": 71.4,
         "snapshot_odds": -250,
-        "best_odds": -250,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 71.5,
@@ -36046,18 +36041,18 @@
        "pick": "Utah Mammoth @ Los Angeles Kings Over 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -129,
-        "implied_pct": 56.3,
+        "name": "DraftKings",
+        "odds": 105,
+        "implied_pct": 48.8,
         "snapshot_odds": 105,
-        "best_odds": -120,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 47.7,
         "fair_odds": 110,
         "verdict": "PASS",
-        "edge_vs_book_pct": -8.6
+        "edge_vs_book_pct": -1.1
        },
        "jerome": {
         "win_pct": null,
@@ -36073,18 +36068,18 @@
        "pick": "Utah Mammoth @ Los Angeles Kings Under 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -129,
-        "implied_pct": 56.3,
+        "name": "DraftKings",
+        "odds": -125,
+        "implied_pct": 55.6,
         "snapshot_odds": -125,
-        "best_odds": -120,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 52.3,
         "fair_odds": -110,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.0
+        "edge_vs_book_pct": -3.3
        },
        "jerome": {
         "win_pct": null,
@@ -36397,7 +36392,7 @@
      "away": "Vegas Golden Knights",
      "home": "San Jose Sharks",
      "start_et": "10:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": "SAP Center at San Jose",
      "final_score": null,
@@ -36420,18 +36415,18 @@
        "pick": "Vegas Golden Knights ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -170,
-        "implied_pct": 63.0,
+        "name": "DraftKings",
+        "odds": -166,
+        "implied_pct": 62.4,
         "snapshot_odds": -166,
-        "best_odds": -166,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 62.2,
         "fair_odds": -165,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -0.8
+        "edge_vs_book_pct": -0.2
        },
        "jerome": {
         "win_pct": null,
@@ -36446,12 +36441,12 @@
        "pick": "San Jose Sharks ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": 140,
         "implied_pct": 41.7,
         "snapshot_odds": 140,
-        "best_odds": 143,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 37.8,
@@ -36472,18 +36467,18 @@
        "pick": "Vegas Golden Knights -1.5",
        "line": -1.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 148,
-        "implied_pct": 40.3,
+        "name": "DraftKings",
+        "odds": 150,
+        "implied_pct": 40.0,
         "snapshot_odds": 150,
-        "best_odds": 150,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 37.4,
         "fair_odds": 167,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.9
+        "edge_vs_book_pct": -2.6
        },
        "jerome": {
         "win_pct": null,
@@ -36498,12 +36493,12 @@
        "pick": "San Jose Sharks +1.5",
        "line": 1.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "FanDuel",
         "odds": -178,
         "implied_pct": 64.0,
         "snapshot_odds": -178,
-        "best_odds": -175,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 62.6,
@@ -36524,18 +36519,18 @@
        "pick": "Vegas Golden Knights @ San Jose Sharks Over 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -115,
-        "implied_pct": 53.5,
+        "name": "DraftKings",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -114,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 49.3,
         "fair_odds": 103,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.2
+        "edge_vs_book_pct": -1.9
        },
        "jerome": {
         "win_pct": null,
@@ -36551,12 +36546,12 @@
        "pick": "Vegas Golden Knights @ San Jose Sharks Under 6.5",
        "line": 6.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -115,
         "implied_pct": 53.5,
         "snapshot_odds": -115,
-        "best_odds": -114,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 50.7,
@@ -39114,14 +39109,14 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Sat Dec 26 2026 9:56 PM ET",
+  "generated_et": "Sat Dec 26 2026 10:11 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
     "url": "https://api-web.nhle.com/v1/schedule/2026-12-26",
     "ok": true,
     "mode": "live",
-    "bytes": 104736
+    "bytes": 102837
    },
    {
     "source": "dfo",
@@ -39135,7 +39130,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261226",
     "ok": true,
     "mode": "live",
-    "bytes": 253435
+    "bytes": 245503
    },
    {
     "source": "nhl_boxscore",
@@ -39149,7 +39144,7 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020602/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12655
+    "bytes": 12659
    },
    {
     "source": "nhl_boxscore",
@@ -39163,7 +39158,7 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020604/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12681
+    "bytes": 12519
    },
    {
     "source": "nhl_boxscore",
@@ -39184,21 +39179,42 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020608/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12580
+    "bytes": 12583
    },
    {
     "source": "nhl_boxscore",
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020605/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12802
+    "bytes": 12807
+   },
+   {
+    "source": "nhl_boxscore",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020609/boxscore",
+    "ok": true,
+    "mode": "live",
+    "bytes": 11589
+   },
+   {
+    "source": "nhl_boxscore",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020610/boxscore",
+    "ok": true,
+    "mode": "live",
+    "bytes": 11809
+   },
+   {
+    "source": "nhl_boxscore",
+    "url": "https://api-web.nhle.com/v1/gamecenter/2026020611/boxscore",
+    "ok": true,
+    "mode": "live",
+    "bytes": 11755
    },
    {
     "source": "espn_nba",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226",
     "ok": true,
     "mode": "live",
-    "bytes": 167878
+    "bytes": 168564
    },
    {
     "source": "espn_nba_injuries",
@@ -39219,7 +39235,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 88218
+    "bytes": 88526
    }
   ],
   "nhl_goalies": [
@@ -39265,7 +39281,7 @@
    {
     "matchup": "TOR @ MTL",
     "start_et": "7:00 PM ET",
-    "state": "in_progress",
+    "state": "final",
     "away_goalie": "Anthony Stolarz",
     "away_status": "confirmed",
     "home_goalie": "Jakub Dobes",
@@ -39330,7 +39346,7 @@
    {
     "matchup": "VAN @ CGY",
     "start_et": "10:00 PM ET",
-    "state": "scheduled",
+    "state": "in_progress",
     "away_goalie": "Leevi Merilainen",
     "away_status": "confirmed",
     "home_goalie": "Dustin Wolf",
@@ -39343,7 +39359,7 @@
    {
     "matchup": "UTA @ LAK",
     "start_et": "10:00 PM ET",
-    "state": "scheduled",
+    "state": "in_progress",
     "away_goalie": "Karel Vejmelka",
     "away_status": "confirmed",
     "home_goalie": "Anton Forsberg",
@@ -39356,7 +39372,7 @@
    {
     "matchup": "VGK @ SJS",
     "start_et": "10:00 PM ET",
-    "state": "scheduled",
+    "state": "in_progress",
     "away_goalie": "Adin Hill",
     "away_status": "confirmed",
     "home_goalie": "Alex Nedeljkovic",

@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-27",
- "updated_at_et": "Sun Dec 27 2026 12:26 PM ET",
- "updated_at_iso": "2026-12-27T12:26:39-05:00",
+ "updated_at_et": "Sun Dec 27 2026 2:14 PM ET",
+ "updated_at_iso": "2026-12-27T14:14:22-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -220,7 +220,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 3,
-   "rank_by_edge_vs_book": 51
+   "rank_by_edge_vs_book": 52
   },
   {
    "id": "NBA-bot-ml-sanantoniospursmlatlantahawkssanantonios",
@@ -273,7 +273,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 4,
-   "rank_by_edge_vs_book": 66
+   "rank_by_edge_vs_book": 67
   },
   {
    "id": "NHL-bot-sk-artturilehkonenover15sogcoloradoavalanch",
@@ -379,7 +379,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 6,
-   "rank_by_edge_vs_book": 47
+   "rank_by_edge_vs_book": 48
   },
   {
    "id": "NHL-bot-sp-newyorkrangers15newyorkrangersstlouisblu",
@@ -485,7 +485,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 8,
-   "rank_by_edge_vs_book": 45
+   "rank_by_edge_vs_book": 46
   },
   {
    "id": "NHL-bot-sk-roopehintzunder25sogdallasstarsmontrealc",
@@ -1121,7 +1121,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 20,
-   "rank_by_edge_vs_book": 61
+   "rank_by_edge_vs_book": 62
   },
   {
    "id": "NHL-bot-sk-brocknelsonover15sogcoloradoavalancheana",
@@ -1174,7 +1174,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 21,
-   "rank_by_edge_vs_book": 69
+   "rank_by_edge_vs_book": 70
   },
   {
    "id": "NHL-bot-sp-chicagoblackhawks15philadelphiaflyerschi",
@@ -1916,7 +1916,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 35,
-   "rank_by_edge_vs_book": 70
+   "rank_by_edge_vs_book": 71
   },
   {
    "id": "NHL-bot-sk-timomeierunder35sogbostonbruinsnewjersey",
@@ -1969,7 +1969,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 36,
-   "rank_by_edge_vs_book": 63
+   "rank_by_edge_vs_book": 64
   },
   {
    "id": "NBA-bot-pts-brandonmillerunder353pmcharlottehornetsm",
@@ -2022,7 +2022,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 37,
-   "rank_by_edge_vs_book": 67
+   "rank_by_edge_vs_book": 68
   },
   {
    "id": "NBA-bot-pts-ryanrollinsunder253pmmilwaukeebucksorlan",
@@ -2605,7 +2605,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 48,
-   "rank_by_edge_vs_book": 71
+   "rank_by_edge_vs_book": 72
   },
   {
    "id": "NHL-bot-sk-cuttergauthierover05pointscoloradoavalan",
@@ -2764,7 +2764,7 @@
    "note": "Confirm Goalie",
    "alt_milestone_line": false,
    "rank": 51,
-   "rank_by_edge_vs_book": 46
+   "rank_by_edge_vs_book": 47
   },
   {
    "id": "NBA-bot-pts-nikolatopicunder55astoklahomacitythunder",
@@ -3044,17 +3044,17 @@
    "book": {
     "name": "Consensus",
     "abbr": "Cons",
-    "odds": -164,
-    "implied_pct": 62.1,
-    "best_odds": -160,
-    "best_book": "DraftKings"
+    "odds": -166,
+    "implied_pct": 62.4,
+    "best_odds": -164,
+    "best_book": "FanDuel"
    },
    "betting_bot": {
     "proj": 2.13,
     "win_pct": 62.8,
     "fair_odds": -169,
     "ev_pct": null,
-    "edge_vs_book_pct": 0.7
+    "edge_vs_book_pct": 0.4
    },
    "jerome": {
     "proj": null,
@@ -3065,13 +3065,13 @@
     "edge_vs_book_pct": null
    },
    "best_model_win_pct": 62.8,
-   "best_edge_vs_book_pct": 0.7,
+   "best_edge_vs_book_pct": 0.4,
    "straight_bet": true,
    "parlay_leg": false,
    "note": null,
    "alt_milestone_line": false,
    "rank": 57,
-   "rank_by_edge_vs_book": 72
+   "rank_by_edge_vs_book": 78
   },
   {
    "id": "NBA-bot-pts-keatonwaglerunder45rebphiladelphia76ersl",
@@ -3336,7 +3336,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 62,
-   "rank_by_edge_vs_book": 64
+   "rank_by_edge_vs_book": 65
   },
   {
    "id": "NBA-bot-pts-ajdybantsaunder153pmwashingtonwizardscle",
@@ -3495,7 +3495,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 65,
-   "rank_by_edge_vs_book": 68
+   "rank_by_edge_vs_book": 69
   },
   {
    "id": "NHL-bot-sk-jtmillerover15sognewyorkrangersstlouisbl",
@@ -4502,7 +4502,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 84,
-   "rank_by_edge_vs_book": 65
+   "rank_by_edge_vs_book": 66
   },
   {
    "id": "NHL-bot-sp-anaheimducks15coloradoavalancheanaheimdu",
@@ -4725,7 +4725,7 @@
    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
    "market": "moneyline",
    "source": "Betting Bot Model · Ready",
-   "game_status": "scheduled",
+   "game_status": "in_progress",
    "book": {
     "name": "FanDuel",
     "abbr": "FD",
@@ -4979,7 +4979,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 93,
-   "rank_by_edge_vs_book": 48
+   "rank_by_edge_vs_book": 49
   },
   {
    "id": "NHL-bot-sk-vasilypodkolzinover15sogedmontonoilersco",
@@ -5615,7 +5615,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 105,
-   "rank_by_edge_vs_book": 49
+   "rank_by_edge_vs_book": 50
   },
   {
    "id": "NHL-bot-sk-beckettsenneckeover05pointscoloradoavala",
@@ -7788,7 +7788,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 146,
-   "rank_by_edge_vs_book": 50
+   "rank_by_edge_vs_book": 51
   },
   {
    "id": "NHL-bot-sk-calemakarover25sogcoloradoavalancheanahe",
@@ -8070,7 +8070,7 @@
     "abbr": "Cons",
     "odds": -125,
     "implied_pct": 55.6,
-    "best_odds": -124,
+    "best_odds": -118,
     "best_book": "FanDuel"
    },
    "betting_bot": {
@@ -8095,7 +8095,7 @@
    "note": null,
    "alt_milestone_line": false,
    "rank": 152,
-   "rank_by_edge_vs_book": 62
+   "rank_by_edge_vs_book": 63
   },
   {
    "id": "P1-nhl-flyers-chicago-blackhawks",
@@ -8110,17 +8110,17 @@
    "book": {
     "name": "Consensus",
     "abbr": "Cons",
-    "odds": -125,
-    "implied_pct": 55.6,
-    "best_odds": -122,
-    "best_book": "FanDuel"
+    "odds": -120,
+    "implied_pct": 54.5,
+    "best_odds": -115,
+    "best_book": "DraftKings"
    },
    "betting_bot": {
     "proj": 1.88,
     "win_pct": 56.1,
     "fair_odds": -128,
     "ev_pct": null,
-    "edge_vs_book_pct": 0.5
+    "edge_vs_book_pct": 1.6
    },
    "jerome": {
     "proj": null,
@@ -8131,13 +8131,13 @@
     "edge_vs_book_pct": null
    },
    "best_model_win_pct": 56.1,
-   "best_edge_vs_book_pct": 0.5,
+   "best_edge_vs_book_pct": 1.6,
    "straight_bet": true,
    "parlay_leg": false,
    "note": null,
    "alt_milestone_line": false,
    "rank": 153,
-   "rank_by_edge_vs_book": 78
+   "rank_by_edge_vs_book": 61
   },
   {
    "id": "P1-nhl-stars-montreal-canadiens",
@@ -8152,8 +8152,8 @@
    "book": {
     "name": "Consensus",
     "abbr": "Cons",
-    "odds": -102,
-    "implied_pct": 50.5,
+    "odds": -100,
+    "implied_pct": 50.0,
     "best_odds": 104,
     "best_book": "FanDuel"
    },
@@ -8162,7 +8162,7 @@
     "win_pct": 54.3,
     "fair_odds": -119,
     "ev_pct": null,
-    "edge_vs_book_pct": 3.8
+    "edge_vs_book_pct": 4.3
    },
    "jerome": {
     "proj": null,
@@ -8173,13 +8173,13 @@
     "edge_vs_book_pct": null
    },
    "best_model_win_pct": 54.3,
-   "best_edge_vs_book_pct": 3.8,
+   "best_edge_vs_book_pct": 4.3,
    "straight_bet": true,
    "parlay_leg": false,
    "note": null,
    "alt_milestone_line": false,
    "rank": 154,
-   "rank_by_edge_vs_book": 52
+   "rank_by_edge_vs_book": 45
   },
   {
    "id": "P1-nhl-senators-new-york-islanders",
@@ -8236,15 +8236,15 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -102,
-     "implied_pct": 50.5,
+     "odds": -100,
+     "implied_pct": 50.0,
      "best_odds": 104,
      "best_book": "FanDuel",
      "books": {
       "DraftKings": -105,
       "FanDuel": 104,
       "BetRivers": 100,
-      "BetMGM": -102
+      "BetMGM": 100
      },
      "source": "Action Network live"
     },
@@ -8254,7 +8254,44 @@
      "proj_1p_home": 0.86,
      "win_pct": 54.3,
      "fair_odds": -119,
-     "edge_vs_book_pct": 3.8
+     "edge_vs_book_pct": 4.3
+    },
+    "jerome": {
+     "win_pct": null,
+     "fair_odds": null,
+     "source": null,
+     "edge_vs_book_pct": null
+    }
+   },
+   {
+    "game_id": "nhl-flyers-chicago-blackhawks",
+    "away": "Philadelphia Flyers",
+    "home": "Chicago Blackhawks",
+    "matchup": "Philadelphia Flyers @ Chicago Blackhawks",
+    "start_et": "3:00 PM ET",
+    "status": "scheduled",
+    "final_score": null,
+    "book": {
+     "name": "Consensus",
+     "odds": -120,
+     "implied_pct": 54.5,
+     "best_odds": -115,
+     "best_book": "DraftKings",
+     "books": {
+      "DraftKings": -115,
+      "FanDuel": -120,
+      "BetRivers": -127,
+      "BetMGM": -125
+     },
+     "source": "Action Network live"
+    },
+    "betting_bot": {
+     "proj_1p_goals": 1.88,
+     "proj_1p_away": 1.03,
+     "proj_1p_home": 0.85,
+     "win_pct": 56.1,
+     "fair_odds": -128,
+     "edge_vs_book_pct": 1.6
     },
     "jerome": {
      "win_pct": null,
@@ -8275,11 +8312,11 @@
      "name": "Consensus",
      "odds": -125,
      "implied_pct": 55.6,
-     "best_odds": -124,
+     "best_odds": -118,
      "best_book": "FanDuel",
      "books": {
       "DraftKings": -130,
-      "FanDuel": -124,
+      "FanDuel": -118,
       "BetRivers": -127,
       "BetMGM": -125
      },
@@ -8310,12 +8347,12 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -164,
-     "implied_pct": 62.1,
-     "best_odds": -160,
-     "best_book": "DraftKings",
+     "odds": -166,
+     "implied_pct": 62.4,
+     "best_odds": -164,
+     "best_book": "FanDuel",
      "books": {
-      "DraftKings": -160,
+      "DraftKings": -166,
       "FanDuel": -164,
       "BetRivers": -177
      },
@@ -8327,44 +8364,7 @@
      "proj_1p_home": 0.96,
      "win_pct": 62.8,
      "fair_odds": -169,
-     "edge_vs_book_pct": 0.7
-    },
-    "jerome": {
-     "win_pct": null,
-     "fair_odds": null,
-     "source": null,
-     "edge_vs_book_pct": null
-    }
-   },
-   {
-    "game_id": "nhl-flyers-chicago-blackhawks",
-    "away": "Philadelphia Flyers",
-    "home": "Chicago Blackhawks",
-    "matchup": "Philadelphia Flyers @ Chicago Blackhawks",
-    "start_et": "3:00 PM ET",
-    "status": "scheduled",
-    "final_score": null,
-    "book": {
-     "name": "Consensus",
-     "odds": -125,
-     "implied_pct": 55.6,
-     "best_odds": -122,
-     "best_book": "FanDuel",
-     "books": {
-      "DraftKings": -125,
-      "FanDuel": -122,
-      "BetRivers": -127,
-      "BetMGM": -125
-     },
-     "source": "Action Network live"
-    },
-    "betting_bot": {
-     "proj_1p_goals": 1.88,
-     "proj_1p_away": 1.03,
-     "proj_1p_home": 0.85,
-     "win_pct": 56.1,
-     "fair_odds": -128,
-     "edge_vs_book_pct": 0.5
+     "edge_vs_book_pct": 0.4
     },
     "jerome": {
      "win_pct": null,
@@ -8390,7 +8390,7 @@
      "books": {
       "DraftKings": -120,
       "FanDuel": -110,
-      "BetRivers": -121,
+      "BetRivers": -120,
       "BetMGM": -118
      },
      "source": "Action Network live"
@@ -8420,13 +8420,13 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -140,
-     "implied_pct": 58.3,
-     "best_odds": -136,
-     "best_book": "FanDuel",
+     "odds": -141,
+     "implied_pct": 58.5,
+     "best_odds": -139,
+     "best_book": "BetRivers",
      "books": {
       "DraftKings": -140,
-      "FanDuel": -136,
+      "FanDuel": -144,
       "BetRivers": -139,
       "BetMGM": -145
      },
@@ -8438,7 +8438,7 @@
      "proj_1p_home": 1.06,
      "win_pct": 57.8,
      "fair_odds": -137,
-     "edge_vs_book_pct": -0.5
+     "edge_vs_book_pct": -0.7
     },
     "jerome": {
      "win_pct": null,
@@ -8457,14 +8457,14 @@
     "final_score": null,
     "book": {
      "name": "Consensus",
-     "odds": -165,
-     "implied_pct": 62.3,
-     "best_odds": -152,
+     "odds": -166,
+     "implied_pct": 62.4,
+     "best_odds": -154,
      "best_book": "FanDuel",
      "books": {
       "DraftKings": -166,
-      "FanDuel": -152,
-      "BetRivers": -165
+      "FanDuel": -154,
+      "BetRivers": -167
      },
      "source": "Action Network live"
     },
@@ -8474,7 +8474,7 @@
      "proj_1p_home": 1.17,
      "win_pct": 61.0,
      "fair_odds": -156,
-     "edge_vs_book_pct": -1.3
+     "edge_vs_book_pct": -1.4
     },
     "jerome": {
      "win_pct": null,
@@ -8485,7 +8485,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Sun Dec 27 2026 12:26 PM ET"
+  "pulled_at_et": "Sun Dec 27 2026 2:14 PM ET"
  },
  "sports": {
   "NBA": {
@@ -18320,17 +18320,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 800,
-        "implied_pct": 11.1,
+        "odds": 825,
+        "implied_pct": 10.8,
         "snapshot_odds": 730,
-        "best_odds": 900,
+        "best_odds": 1050,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 13.1,
         "fair_odds": 663,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.0
+        "edge_vs_book_pct": 2.3
        },
        "jerome": {
         "win_pct": null,
@@ -18346,17 +18346,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -1300,
-        "implied_pct": 92.9,
+        "odds": -1394,
+        "implied_pct": 93.3,
         "snapshot_odds": -1040,
-        "best_odds": -1200,
+        "best_odds": -1350,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 86.8,
         "fair_odds": -658,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.1
+        "edge_vs_book_pct": -6.5
        },
        "jerome": {
         "win_pct": null,
@@ -18371,18 +18371,18 @@
        "pick": "Oklahoma City Thunder +16.5",
        "line": 16.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "name": "DraftKings",
+        "odds": -114,
+        "implied_pct": 53.3,
         "snapshot_odds": -114,
-        "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.9,
         "fair_odds": -117,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.4
+        "edge_vs_book_pct": 0.6
        },
        "jerome": {
         "win_pct": null,
@@ -18397,18 +18397,18 @@
        "pick": "Houston Rockets -16.5",
        "line": -16.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -114,
-        "implied_pct": 53.3,
+        "name": "DraftKings",
+        "odds": -106,
+        "implied_pct": 51.5,
         "snapshot_odds": -106,
-        "best_odds": -114,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.1,
         "fair_odds": 117,
         "verdict": "PASS",
-        "edge_vs_book_pct": -7.2
+        "edge_vs_book_pct": -5.4
        },
        "jerome": {
         "win_pct": null,
@@ -18424,17 +18424,17 @@
        "line": 219.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -106,
-        "best_odds": -108,
-        "best_book": "BetRivers"
+        "best_odds": -112,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 52.6,
         "fair_odds": -111,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.2
+        "edge_vs_book_pct": -0.9
        },
        "jerome": {
         "win_pct": null,
@@ -18451,17 +18451,17 @@
        "line": 219.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -110,
-        "best_odds": -108,
-        "best_book": "BetRivers"
+        "best_odds": -112,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 47.4,
         "fair_odds": 111,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.0
+        "edge_vs_book_pct": -6.1
        },
        "jerome": {
         "win_pct": null,
@@ -18520,13 +18520,7 @@
         "injury": "Knee"
        }
       ],
-      "h": [
-       {
-        "player": "Jabari Smith Jr.",
-        "status": "Probable",
-        "injury": "Ankle"
-       }
-      ]
+      "h": []
      },
      "betting_bot_player_projections": {
       "a": [
@@ -18705,17 +18699,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 310,
-        "implied_pct": 24.4,
+        "odds": 337,
+        "implied_pct": 22.9,
         "snapshot_odds": 315,
-        "best_odds": 320,
+        "best_odds": 350,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 24.7,
         "fair_odds": 305,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.3
+        "edge_vs_book_pct": 1.8
        },
        "jerome": {
         "win_pct": null,
@@ -18731,17 +18725,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -399,
-        "implied_pct": 80.0,
+        "odds": -429,
+        "implied_pct": 81.1,
         "snapshot_odds": -393,
-        "best_odds": -393,
+        "best_odds": -408,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 75.3,
         "fair_odds": -305,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -4.7
+        "edge_vs_book_pct": -5.8
        },
        "jerome": {
         "win_pct": null,
@@ -18756,18 +18750,18 @@
        "pick": "Charlotte Hornets +9.5",
        "line": 9.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "name": "FanDuel",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 52.4,
         "fair_odds": -110,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.0
+        "edge_vs_book_pct": 1.2
        },
        "jerome": {
         "win_pct": null,
@@ -18782,12 +18776,12 @@
        "pick": "Miami Heat -9.5",
        "line": -9.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -110,
         "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -106,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 47.6,
@@ -18860,9 +18854,9 @@
      "injuries": {
       "a": [
        {
-        "player": "Coby White",
+        "player": "Naz Reid",
         "status": "OUT",
-        "injury": "Groin"
+        "injury": "Knee"
        },
        {
         "player": "Moussa Diabate",
@@ -18870,9 +18864,9 @@
         "injury": "Concussion"
        },
        {
-        "player": "Grayson Allen",
+        "player": "Coby White",
         "status": "OUT",
-        "injury": "Knee"
+        "injury": "Groin"
        },
        {
         "player": "Kon Knueppel",
@@ -19101,17 +19095,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 393,
-        "implied_pct": 20.3,
+        "odds": 336,
+        "implied_pct": 22.9,
         "snapshot_odds": 396,
-        "best_odds": 425,
+        "best_odds": 370,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 20.5,
         "fair_odds": 388,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.2
+        "edge_vs_book_pct": -2.4
        },
        "jerome": {
         "win_pct": null,
@@ -19127,17 +19121,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -516,
-        "implied_pct": 83.8,
+        "odds": -430,
+        "implied_pct": 81.1,
         "snapshot_odds": -500,
-        "best_odds": -510,
+        "best_odds": -420,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 79.5,
         "fair_odds": -388,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.3
+        "edge_vs_book_pct": -1.6
        },
        "jerome": {
         "win_pct": null,
@@ -19152,12 +19146,12 @@
        "pick": "Brooklyn Nets +11.5",
        "line": 11.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "FanDuel",
         "odds": -110,
         "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -108,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.2,
@@ -19178,18 +19172,18 @@
        "pick": "New York Knicks -11.5",
        "line": -11.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "name": "DraftKings",
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -108,
-        "best_odds": -109,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.8,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.6
+        "edge_vs_book_pct": -5.1
        },
        "jerome": {
         "win_pct": null,
@@ -19209,7 +19203,7 @@
         "implied_pct": 52.4,
         "snapshot_odds": -113,
         "best_odds": -108,
-        "best_book": "FanDuel"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 53.6,
@@ -19236,7 +19230,7 @@
         "implied_pct": 52.4,
         "snapshot_odds": -107,
         "best_odds": -108,
-        "best_book": "FanDuel"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 46.4,
@@ -19519,17 +19513,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 369,
-        "implied_pct": 21.3,
+        "odds": 311,
+        "implied_pct": 24.3,
         "snapshot_odds": 389,
-        "best_odds": 410,
+        "best_odds": 330,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 21.2,
         "fair_odds": 372,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.1
+        "edge_vs_book_pct": -3.1
        },
        "jerome": {
         "win_pct": null,
@@ -19545,17 +19539,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -481,
-        "implied_pct": 82.8,
+        "odds": -393,
+        "implied_pct": 79.7,
         "snapshot_odds": -500,
-        "best_odds": -460,
+        "best_odds": -390,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 78.8,
         "fair_odds": -372,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.0
+        "edge_vs_book_pct": -0.9
        },
        "jerome": {
         "win_pct": null,
@@ -19571,17 +19565,17 @@
        "line": 11.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -114,
-        "implied_pct": 53.3,
+        "odds": -150,
+        "implied_pct": 60.0,
         "snapshot_odds": -105,
-        "best_odds": -114,
-        "best_book": "DraftKings"
+        "best_odds": -150,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 52.4,
         "fair_odds": -110,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.9
+        "edge_vs_book_pct": -7.6
        },
        "jerome": {
         "win_pct": null,
@@ -19597,17 +19591,17 @@
        "line": -11.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "odds": 115,
+        "implied_pct": 46.5,
         "snapshot_odds": -110,
-        "best_odds": -106,
-        "best_book": "DraftKings"
+        "best_odds": 115,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 47.6,
         "fair_odds": 110,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.9
+        "edge_vs_book_pct": 1.1
        },
        "jerome": {
         "win_pct": null,
@@ -19623,17 +19617,17 @@
        "line": 228.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -110,
-        "best_odds": -106,
+        "best_odds": -112,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 49.8,
         "fair_odds": 101,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.1
+        "edge_vs_book_pct": -3.0
        },
        "jerome": {
         "win_pct": null,
@@ -19650,17 +19644,17 @@
        "line": 228.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -110,
-        "best_odds": -106,
+        "best_odds": -112,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 50.2,
         "fair_odds": -101,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.7
+        "edge_vs_book_pct": -2.6
        },
        "jerome": {
         "win_pct": null,
@@ -19674,19 +19668,14 @@
      "injuries": {
       "a": [
        {
-        "player": "Kyshawn George",
-        "status": "OUT",
-        "injury": "Groin"
-       },
-       {
-        "player": "Anthony Davis",
-        "status": "OUT",
-        "injury": "Back"
-       },
-       {
         "player": "Tristan Vukcevic",
         "status": "OUT",
         "injury": "Hip"
+       },
+       {
+        "player": "Kyshawn George",
+        "status": "OUT",
+        "injury": "Groin"
        },
        {
         "player": "Justin Champagnie",
@@ -19697,6 +19686,11 @@
         "player": "Jamir Watkins",
         "status": "OUT",
         "injury": "Knee"
+       },
+       {
+        "player": "Will Riley",
+        "status": "Questionable",
+        "injury": "Head"
        }
       ],
       "h": [
@@ -19903,17 +19897,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 267,
-        "implied_pct": 27.2,
+        "odds": 263,
+        "implied_pct": 27.5,
         "snapshot_odds": 250,
-        "best_odds": 280,
+        "best_odds": 275,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 24.6,
         "fair_odds": 307,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.6
+        "edge_vs_book_pct": -2.9
        },
        "jerome": {
         "win_pct": null,
@@ -19929,17 +19923,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -344,
-        "implied_pct": 77.5,
+        "odds": -327,
+        "implied_pct": 76.6,
         "snapshot_odds": -298,
-        "best_odds": -318,
+        "best_odds": -325,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 75.4,
         "fair_odds": -307,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -2.1
+        "edge_vs_book_pct": -1.2
        },
        "jerome": {
         "win_pct": null,
@@ -20006,18 +20000,18 @@
        "pick": "Milwaukee Bucks @ Orlando Magic Over 220.5",
        "line": 220.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -107,
-        "implied_pct": 51.7,
+        "name": "DraftKings",
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -108,
-        "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 51.6,
         "fair_odds": -107,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.1
+        "edge_vs_book_pct": -0.3
        },
        "jerome": {
         "win_pct": null,
@@ -20033,18 +20027,18 @@
        "pick": "Milwaukee Bucks @ Orlando Magic Under 220.5",
        "line": 220.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -107,
-        "implied_pct": 51.7,
+        "name": "FanDuel",
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 48.4,
         "fair_odds": 107,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.3
+        "edge_vs_book_pct": -4.0
        },
        "jerome": {
         "win_pct": null,
@@ -20305,17 +20299,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -141,
-        "implied_pct": 58.5,
+        "odds": -147,
+        "implied_pct": 59.5,
         "snapshot_odds": -132,
-        "best_odds": -138,
+        "best_odds": -144,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 56.9,
         "fair_odds": -132,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.6
+        "edge_vs_book_pct": -2.6
        },
        "jerome": {
         "win_pct": null,
@@ -20331,17 +20325,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 119,
-        "implied_pct": 45.7,
+        "odds": 124,
+        "implied_pct": 44.6,
         "snapshot_odds": 114,
-        "best_odds": 120,
+        "best_odds": 124,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 43.1,
         "fair_odds": 132,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.6
+        "edge_vs_book_pct": -1.5
        },
        "jerome": {
         "win_pct": null,
@@ -20357,17 +20351,17 @@
        "line": -2.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -111,
-        "implied_pct": 52.6,
+        "odds": -113,
+        "implied_pct": 53.1,
         "snapshot_odds": -103,
-        "best_odds": -110,
-        "best_book": "FanDuel"
+        "best_odds": -112,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 50.3,
         "fair_odds": -101,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.3
+        "edge_vs_book_pct": -2.8
        },
        "jerome": {
         "win_pct": null,
@@ -20386,8 +20380,8 @@
         "odds": -109,
         "implied_pct": 52.2,
         "snapshot_odds": -112,
-        "best_odds": -108,
-        "best_book": "DraftKings"
+        "best_odds": -106,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 49.7,
@@ -20705,17 +20699,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 182,
-        "implied_pct": 35.5,
+        "odds": 160,
+        "implied_pct": 38.5,
         "snapshot_odds": 188,
-        "best_odds": 188,
+        "best_odds": 160,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 30.7,
         "fair_odds": 226,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.8
+        "edge_vs_book_pct": -7.8
        },
        "jerome": {
         "win_pct": null,
@@ -20731,17 +20725,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -223,
-        "implied_pct": 69.0,
+        "odds": -190,
+        "implied_pct": 65.5,
         "snapshot_odds": -215,
-        "best_odds": -220,
+        "best_odds": -190,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 69.3,
         "fair_odds": -226,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.3
+        "edge_vs_book_pct": 3.8
        },
        "jerome": {
         "win_pct": null,
@@ -20756,12 +20750,12 @@
        "pick": "Atlanta Hawks +5.5",
        "line": 5.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -110,
         "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -108,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 47,
@@ -20782,12 +20776,12 @@
        "pick": "San Antonio Spurs -5.5",
        "line": -5.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -110,
         "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -110,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53,
@@ -20809,17 +20803,17 @@
        "line": 220.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -114,
         "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 52.1,
         "fair_odds": -109,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.6
+        "edge_vs_book_pct": -0.7
        },
        "jerome": {
         "win_pct": null,
@@ -20836,17 +20830,17 @@
        "line": 220.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -106,
-        "implied_pct": 51.5,
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -106,
         "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 47.9,
         "fair_odds": 109,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.6
+        "edge_vs_book_pct": -4.9
        },
        "jerome": {
         "win_pct": null,
@@ -20859,6 +20853,11 @@
      ],
      "injuries": {
       "a": [
+       {
+        "player": "Corey Kispert",
+        "status": "OUT",
+        "injury": "Personal"
+       },
        {
         "player": "Aaron Wiggins",
         "status": "OUT",
@@ -20892,6 +20891,11 @@
       ],
       "h": [
        {
+        "player": "Victor Wembanyama",
+        "status": "OUT",
+        "injury": "Ankle"
+       },
+       {
         "player": "Jayden Quaintance",
         "status": "OUT",
         "injury": "Knee"
@@ -20907,9 +20911,9 @@
         "injury": "Hamstring"
        },
        {
-        "player": "Victor Wembanyama",
+        "player": "Jordan McLaughlin",
         "status": "Doubtful",
-        "injury": "Ankle"
+        "injury": "Illness"
        },
        {
         "player": "Maliq Brown",
@@ -21102,17 +21106,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 113,
-        "implied_pct": 46.9,
+        "odds": 102,
+        "implied_pct": 49.5,
         "snapshot_odds": 130,
-        "best_odds": 118,
-        "best_book": "FanDuel"
+        "best_odds": 106,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 40.6,
         "fair_odds": 146,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.3
+        "edge_vs_book_pct": -8.9
        },
        "jerome": {
         "win_pct": null,
@@ -21128,17 +21132,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -134,
-        "implied_pct": 57.3,
+        "odds": -122,
+        "implied_pct": 55.0,
         "snapshot_odds": -151,
-        "best_odds": -134,
-        "best_book": "DraftKings"
+        "best_odds": -118,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 59.4,
         "fair_odds": -146,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.1
+        "edge_vs_book_pct": 4.4
        },
        "jerome": {
         "win_pct": null,
@@ -21206,17 +21210,17 @@
        "line": 217.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -110,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": -108,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 52.7,
         "fair_odds": -111,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.5
+        "edge_vs_book_pct": 0.8
        },
        "jerome": {
         "win_pct": null,
@@ -21233,17 +21237,17 @@
        "line": 217.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -110,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": -108,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 47.3,
         "fair_odds": 111,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.9
+        "edge_vs_book_pct": -4.6
        },
        "jerome": {
         "win_pct": null,
@@ -21256,6 +21260,11 @@
      ],
      "injuries": {
       "a": [
+       {
+        "player": "Robert Williams III",
+        "status": "OUT",
+        "injury": "Rest"
+       },
        {
         "player": "Damian Lillard",
         "status": "OUT",
@@ -21274,9 +21283,14 @@
       ],
       "h": [
        {
-        "player": "Cade Cunningham",
+        "player": "Taurean Prince",
         "status": "OUT",
         "injury": "Knee"
+       },
+       {
+        "player": "John Collins",
+        "status": "OUT",
+        "injury": "Ankle"
        },
        {
         "player": "Jalen Duren",
@@ -21284,14 +21298,14 @@
         "injury": "Hamstring"
        },
        {
-        "player": "Taurean Prince",
+        "player": "Cade Cunningham",
         "status": "OUT",
         "injury": "Knee"
        },
        {
-        "player": "John Collins",
-        "status": "Day-To-Day",
-        "injury": "Ankle"
+        "player": "Tolu Smith",
+        "status": "Questionable",
+        "injury": "Knee"
        }
       ]
      },
@@ -21521,8 +21535,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 338,
-        "implied_pct": 22.8,
+        "odds": 346,
+        "implied_pct": 22.4,
         "snapshot_odds": 340,
         "best_odds": 375,
         "best_book": "BetRivers"
@@ -21531,7 +21545,7 @@
         "win_pct": 23.6,
         "fair_odds": 324,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.8
+        "edge_vs_book_pct": 1.2
        },
        "jerome": {
         "win_pct": null,
@@ -21547,17 +21561,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -435,
-        "implied_pct": 81.3,
+        "odds": -445,
+        "implied_pct": 81.7,
         "snapshot_odds": -405,
-        "best_odds": -420,
-        "best_book": "FanDuel"
+        "best_odds": -440,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 76.4,
         "fair_odds": -324,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -4.9
+        "edge_vs_book_pct": -5.3
        },
        "jerome": {
         "win_pct": null,
@@ -21628,8 +21642,8 @@
         "odds": -108,
         "implied_pct": 51.9,
         "snapshot_odds": -110,
-        "best_odds": -105,
-        "best_book": "DraftKings"
+        "best_odds": -106,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 47.7,
@@ -21655,8 +21669,8 @@
         "odds": -108,
         "implied_pct": 51.9,
         "snapshot_odds": -108,
-        "best_odds": -105,
-        "best_book": "DraftKings"
+        "best_odds": -106,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 52.3,
@@ -21947,17 +21961,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -119,
-        "implied_pct": 54.3,
+        "odds": -118,
+        "implied_pct": 54.1,
         "snapshot_odds": -119,
-        "best_odds": -118,
-        "best_book": "FanDuel"
+        "best_odds": -115,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 55.6,
         "fair_odds": -125,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.3
+        "edge_vs_book_pct": 1.5
        },
        "jerome": {
         "win_pct": null,
@@ -21973,10 +21987,10 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 100,
+        "odds": -100,
         "implied_pct": 50.0,
         "snapshot_odds": 104,
-        "best_odds": 104,
+        "best_odds": 102,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -21999,17 +22013,17 @@
        "line": -1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -106,
+        "implied_pct": 51.5,
         "snapshot_odds": -108,
-        "best_odds": -106,
-        "best_book": "FanDuel"
+        "best_odds": -102,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 53.3,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.9
+        "edge_vs_book_pct": 1.8
        },
        "jerome": {
         "win_pct": null,
@@ -22025,8 +22039,8 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -111,
-        "implied_pct": 52.6,
+        "odds": -114,
+        "implied_pct": 53.3,
         "snapshot_odds": -105,
         "best_odds": -108,
         "best_book": "BetRivers"
@@ -22035,7 +22049,7 @@
         "win_pct": 46.7,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.9
+        "edge_vs_book_pct": -6.6
        },
        "jerome": {
         "win_pct": null,
@@ -22363,17 +22377,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 113,
-        "implied_pct": 46.9,
+        "odds": 110,
+        "implied_pct": 47.6,
         "snapshot_odds": 116,
-        "best_odds": 116,
+        "best_odds": 114,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 47.2,
         "fair_odds": 112,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.3
+        "edge_vs_book_pct": -0.4
        },
        "jerome": {
         "win_pct": null,
@@ -22389,8 +22403,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -135,
-        "implied_pct": 57.4,
+        "odds": -130,
+        "implied_pct": 56.5,
         "snapshot_odds": -131,
         "best_odds": -131,
         "best_book": "DraftKings"
@@ -22399,7 +22413,7 @@
         "win_pct": 52.8,
         "fair_odds": -112,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.6
+        "edge_vs_book_pct": -3.7
        },
        "jerome": {
         "win_pct": null,
@@ -22415,17 +22429,17 @@
        "line": 2.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -111,
-        "implied_pct": 52.6,
+        "odds": -112,
+        "implied_pct": 52.8,
         "snapshot_odds": -110,
-        "best_odds": -110,
+        "best_odds": -108,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 53.1,
         "fair_odds": -113,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.5
+        "edge_vs_book_pct": 0.3
        },
        "jerome": {
         "win_pct": null,
@@ -22471,7 +22485,7 @@
         "implied_pct": 52.4,
         "snapshot_odds": -110,
         "best_odds": -110,
-        "best_book": "DraftKings"
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 53,
@@ -22498,7 +22512,7 @@
         "implied_pct": 52.4,
         "snapshot_odds": -110,
         "best_odds": -110,
-        "best_book": "DraftKings"
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 47,
@@ -22845,18 +22859,18 @@
        "pick": "Philadelphia 76ers -8.5",
        "line": -8.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -120,
-        "implied_pct": 54.5,
+        "name": "DraftKings",
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -120,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 47,
         "fair_odds": 113,
         "verdict": "PASS",
-        "edge_vs_book_pct": -7.5
+        "edge_vs_book_pct": -5.4
        },
        "jerome": {
         "win_pct": null,
@@ -22871,18 +22885,18 @@
        "pick": "Los Angeles Clippers +8.5",
        "line": 8.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -104,
-        "implied_pct": 51.0,
+        "name": "DraftKings",
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -104,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53,
         "fair_odds": -113,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.0
+        "edge_vs_book_pct": 0.6
        },
        "jerome": {
         "win_pct": null,
@@ -29620,7 +29634,7 @@
         "odds": -150,
         "implied_pct": 60.0,
         "snapshot_odds": -155,
-        "best_odds": -148,
+        "best_odds": -142,
         "best_book": "DraftKings"
        },
        "betting_bot": {
@@ -29698,7 +29712,7 @@
         "odds": -210,
         "implied_pct": 67.7,
         "snapshot_odds": -200,
-        "best_odds": -205,
+        "best_odds": -200,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -29724,7 +29738,7 @@
         "odds": 110,
         "implied_pct": 47.6,
         "snapshot_odds": -130,
-        "best_odds": 110,
+        "best_odds": 105,
         "best_book": "DraftKings"
        },
        "betting_bot": {
@@ -29751,7 +29765,7 @@
         "odds": 110,
         "implied_pct": 47.6,
         "snapshot_odds": 110,
-        "best_odds": 110,
+        "best_odds": 105,
         "best_book": "DraftKings"
        },
        "betting_bot": {
@@ -29814,7 +29828,7 @@
         }
        ],
        "prelock_goalie": "Joseph Woll",
-       "prelock_status": "expected"
+       "prelock_status": "confirmed"
       },
       "home": {
        "goalie": "Drew Commesso",
@@ -30105,17 +30119,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 118,
-        "implied_pct": 45.9,
+        "odds": 115,
+        "implied_pct": 46.5,
         "snapshot_odds": 112,
-        "best_odds": 118,
+        "best_odds": 115,
         "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 43,
         "fair_odds": 133,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.9
+        "edge_vs_book_pct": -3.5
        },
        "jerome": {
         "win_pct": null,
@@ -30131,17 +30145,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -138,
-        "implied_pct": 58.0,
+        "odds": -135,
+        "implied_pct": 57.4,
         "snapshot_odds": -130,
-        "best_odds": -134,
-        "best_book": "FanDuel"
+        "best_odds": -130,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 57,
         "fair_odds": -133,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.0
+        "edge_vs_book_pct": -0.4
        },
        "jerome": {
         "win_pct": null,
@@ -30157,17 +30171,17 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -222,
-        "implied_pct": 68.9,
+        "odds": -225,
+        "implied_pct": 69.2,
         "snapshot_odds": -230,
         "best_odds": -220,
-        "best_book": "BetMGM"
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 67.9,
         "fair_odds": -212,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -1.0
+        "edge_vs_book_pct": -1.3
        },
        "jerome": {
         "win_pct": null,
@@ -30209,17 +30223,17 @@
        "line": 6.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -118,
-        "implied_pct": 54.1,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": 106,
-        "best_odds": -118,
-        "best_book": "DraftKings"
+        "best_odds": -114,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 46.7,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -7.4
+        "edge_vs_book_pct": -6.8
        },
        "jerome": {
         "win_pct": null,
@@ -30236,17 +30250,17 @@
        "line": 6.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -118,
-        "implied_pct": 54.1,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -122,
-        "best_odds": -118,
-        "best_book": "DraftKings"
+        "best_odds": -114,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 53.3,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.8
+        "edge_vs_book_pct": -0.2
        },
        "jerome": {
         "win_pct": null,
@@ -30645,17 +30659,17 @@
        "line": -1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 148,
-        "implied_pct": 40.3,
+        "odds": 146,
+        "implied_pct": 40.7,
         "snapshot_odds": 152,
-        "best_odds": 152,
-        "best_book": "FanDuel"
+        "best_odds": 150,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 38.5,
         "fair_odds": 160,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.8
+        "edge_vs_book_pct": -2.2
        },
        "jerome": {
         "win_pct": null,
@@ -30697,17 +30711,17 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 114,
-        "implied_pct": 46.7,
+        "odds": 112,
+        "implied_pct": 47.2,
         "snapshot_odds": -140,
-        "best_odds": 114,
-        "best_book": "DraftKings"
+        "best_odds": 112,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 57.6,
         "fair_odds": -136,
         "verdict": "PASS",
-        "edge_vs_book_pct": 10.9
+        "edge_vs_book_pct": 10.4
        },
        "jerome": {
         "win_pct": null,
@@ -30724,17 +30738,17 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 114,
-        "implied_pct": 46.7,
+        "odds": 112,
+        "implied_pct": 47.2,
         "snapshot_odds": 114,
-        "best_odds": 114,
-        "best_book": "DraftKings"
+        "best_odds": 112,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 42.4,
         "fair_odds": 136,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.3
+        "edge_vs_book_pct": -4.8
        },
        "jerome": {
         "win_pct": null,
@@ -31097,8 +31111,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 159,
-        "implied_pct": 38.6,
+        "odds": 158,
+        "implied_pct": 38.8,
         "snapshot_odds": 164,
         "best_odds": 164,
         "best_book": "DraftKings"
@@ -31107,7 +31121,7 @@
         "win_pct": 39.1,
         "fair_odds": 156,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.5
+        "edge_vs_book_pct": 0.3
        },
        "jerome": {
         "win_pct": null,
@@ -31564,17 +31578,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -119,
-        "implied_pct": 54.3,
+        "odds": -120,
+        "implied_pct": 54.5,
         "snapshot_odds": -115,
-        "best_odds": -113,
-        "best_book": "BetRivers"
+        "best_odds": -118,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 52.5,
         "fair_odds": -111,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.8
+        "edge_vs_book_pct": -2.0
        },
        "jerome": {
         "win_pct": null,
@@ -31590,17 +31604,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -101,
-        "implied_pct": 50.2,
+        "odds": -100,
+        "implied_pct": 50.0,
         "snapshot_odds": -104,
         "best_odds": 100,
-        "best_book": "BetMGM"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 47.5,
         "fair_odds": 111,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.7
+        "edge_vs_book_pct": -2.5
        },
        "jerome": {
         "win_pct": null,
@@ -31616,17 +31630,17 @@
        "line": -1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 225,
-        "implied_pct": 30.8,
+        "odds": 220,
+        "implied_pct": 31.2,
         "snapshot_odds": 225,
-        "best_odds": 240,
-        "best_book": "BetRivers"
+        "best_odds": 220,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 28,
         "fair_odds": 257,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.8
+        "edge_vs_book_pct": -3.2
        },
        "jerome": {
         "win_pct": null,
@@ -31668,17 +31682,17 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -125,
-        "implied_pct": 55.6,
+        "odds": -132,
+        "implied_pct": 56.9,
         "snapshot_odds": 102,
-        "best_odds": -122,
+        "best_odds": -130,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 50.1,
         "fair_odds": -100,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.5
+        "edge_vs_book_pct": -6.8
        },
        "jerome": {
         "win_pct": null,
@@ -31695,17 +31709,17 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -125,
-        "implied_pct": 55.6,
+        "odds": -132,
+        "implied_pct": 56.9,
         "snapshot_odds": -122,
-        "best_odds": -122,
+        "best_odds": -130,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 49.9,
         "fair_odds": 100,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.7
+        "edge_vs_book_pct": -7.0
        },
        "jerome": {
         "win_pct": null,
@@ -31761,7 +31775,7 @@
         }
        ],
        "prelock_goalie": "Jake Oettinger",
-       "prelock_status": "expected"
+       "prelock_status": "confirmed"
       },
       "home": {
        "goalie": "Jakub Dobes",
@@ -32052,17 +32066,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 163,
-        "implied_pct": 38.0,
+        "odds": 164,
+        "implied_pct": 37.9,
         "snapshot_odds": 172,
         "best_odds": 165,
-        "best_book": "BetMGM"
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 33.7,
         "fair_odds": 197,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.3
+        "edge_vs_book_pct": -4.2
        },
        "jerome": {
         "win_pct": null,
@@ -32078,17 +32092,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -195,
-        "implied_pct": 66.1,
+        "odds": -200,
+        "implied_pct": 66.7,
         "snapshot_odds": -205,
-        "best_odds": -195,
-        "best_book": "BetRivers"
+        "best_odds": -190,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 66.3,
         "fair_odds": -197,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.2
+        "edge_vs_book_pct": -0.4
        },
        "jerome": {
         "win_pct": null,
@@ -32107,8 +32121,8 @@
         "odds": -150,
         "implied_pct": 60.0,
         "snapshot_odds": -142,
-        "best_odds": -145,
-        "best_book": "BetMGM"
+        "best_odds": -148,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 58.4,
@@ -32133,8 +32147,8 @@
         "odds": 124,
         "implied_pct": 44.6,
         "snapshot_odds": 124,
-        "best_odds": 124,
-        "best_book": "DraftKings"
+        "best_odds": 125,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 41.6,
@@ -32156,17 +32170,17 @@
        "line": 6.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 109,
-        "implied_pct": 47.8,
+        "odds": 105,
+        "implied_pct": 48.8,
         "snapshot_odds": -122,
         "best_odds": 110,
-        "best_book": "DraftKings"
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 53.2,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": 5.4
+        "edge_vs_book_pct": 4.4
        },
        "jerome": {
         "win_pct": null,
@@ -32183,17 +32197,17 @@
        "line": 6.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 109,
-        "implied_pct": 47.8,
+        "odds": 105,
+        "implied_pct": 48.8,
         "snapshot_odds": 108,
         "best_odds": 110,
-        "best_book": "DraftKings"
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 46.8,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.0
+        "edge_vs_book_pct": -2.0
        },
        "jerome": {
         "win_pct": null,
@@ -32569,7 +32583,7 @@
         "odds": 145,
         "implied_pct": 40.8,
         "snapshot_odds": 152,
-        "best_odds": 155,
+        "best_odds": 150,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -32621,7 +32635,7 @@
         "odds": -165,
         "implied_pct": 62.3,
         "snapshot_odds": -160,
-        "best_odds": -155,
+        "best_odds": -159,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -32647,7 +32661,7 @@
         "odds": 110,
         "implied_pct": 47.6,
         "snapshot_odds": -130,
-        "best_odds": 115,
+        "best_odds": 117,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -32674,7 +32688,7 @@
         "odds": 110,
         "implied_pct": 47.6,
         "snapshot_odds": 114,
-        "best_odds": 115,
+        "best_odds": 117,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -33092,7 +33106,7 @@
      "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "FanDuel",
       "abbr": "FD",
@@ -33145,7 +33159,7 @@
      "game": "Arizona Cardinals @ New Orleans Saints",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -33250,7 +33264,7 @@
      "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "FanDuel",
       "abbr": "FD",
@@ -33301,7 +33315,7 @@
      "game": "Arizona Cardinals @ New Orleans Saints",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "scheduled",
+     "game_status": "in_progress",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -33351,7 +33365,7 @@
      "away": "New England Patriots",
      "home": "New York Jets",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -33374,18 +33388,18 @@
        "pick": "New England Patriots ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 112,
-        "implied_pct": 47.2,
+        "name": "FanDuel",
+        "odds": 124,
+        "implied_pct": 44.6,
         "snapshot_odds": 124,
-        "best_odds": 112,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 45.7,
         "fair_odds": 119,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.5
+        "edge_vs_book_pct": 1.1
        },
        "jerome": {
         "win_pct": null,
@@ -33400,18 +33414,18 @@
        "pick": "New York Jets ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -130,
-        "implied_pct": 56.5,
+        "name": "DraftKings",
+        "odds": -139,
+        "implied_pct": 58.2,
         "snapshot_odds": -139,
-        "best_odds": -129,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 54.3,
         "fair_odds": -119,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.2
+        "edge_vs_book_pct": -3.9
        },
        "jerome": {
         "win_pct": null,
@@ -33426,18 +33440,18 @@
        "pick": "New England Patriots +2.5",
        "line": 2.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -113,
-        "implied_pct": 53.1,
+        "name": "FanDuel",
+        "odds": -100,
+        "implied_pct": 50.0,
         "snapshot_odds": -100,
-        "best_odds": -110,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 51.4,
         "fair_odds": -106,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.7
+        "edge_vs_book_pct": 1.4
        },
        "jerome": {
         "win_pct": null,
@@ -33452,18 +33466,18 @@
        "pick": "New York Jets -2.5",
        "line": -2.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -107,
-        "implied_pct": 51.7,
+        "name": "DraftKings",
+        "odds": -113,
+        "implied_pct": 53.1,
         "snapshot_odds": -113,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 48.6,
         "fair_odds": 106,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.1
+        "edge_vs_book_pct": -4.5
        },
        "jerome": {
         "win_pct": null,
@@ -33478,18 +33492,18 @@
        "pick": "New England Patriots @ New York Jets Over 40.5",
        "line": 40.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "name": "DraftKings",
+        "odds": -114,
+        "implied_pct": 53.3,
         "snapshot_odds": -114,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 54,
         "fair_odds": -117,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.8
+        "edge_vs_book_pct": 0.7
        },
        "jerome": {
         "win_pct": null,
@@ -33505,12 +33519,12 @@
        "pick": "New England Patriots @ New York Jets Under 40.5",
        "line": 40.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -105,
         "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46,
@@ -33534,7 +33548,7 @@
      "away": "Cleveland Browns",
      "home": "Baltimore Ravens",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -33557,18 +33571,18 @@
        "pick": "Cleveland Browns ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 135,
-        "implied_pct": 42.6,
+        "name": "FanDuel",
+        "odds": 134,
+        "implied_pct": 42.7,
         "snapshot_odds": 134,
-        "best_odds": 145,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 44.4,
         "fair_odds": 125,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.8
+        "edge_vs_book_pct": 1.7
        },
        "jerome": {
         "win_pct": null,
@@ -33583,18 +33597,18 @@
        "pick": "Baltimore Ravens ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -160,
-        "implied_pct": 61.5,
+        "name": "DraftKings",
+        "odds": -153,
+        "implied_pct": 60.5,
         "snapshot_odds": -153,
-        "best_odds": -155,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 55.6,
         "fair_odds": -125,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.9
+        "edge_vs_book_pct": -4.9
        },
        "jerome": {
         "win_pct": null,
@@ -33609,18 +33623,18 @@
        "pick": "Cleveland Browns +3.0",
        "line": 3,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -112,
-        "implied_pct": 52.8,
+        "name": "DraftKings",
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -107,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.2,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.4
+        "edge_vs_book_pct": 0.8
        },
        "jerome": {
         "win_pct": null,
@@ -33635,18 +33649,18 @@
        "pick": "Baltimore Ravens -3.0",
        "line": -3,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "name": "FanDuel",
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -108,
-        "best_odds": -105,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.8,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.4
+        "edge_vs_book_pct": -5.1
        },
        "jerome": {
         "win_pct": null,
@@ -33661,18 +33675,18 @@
        "pick": "Cleveland Browns @ Baltimore Ravens Over 41.5",
        "line": 41.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -103,
-        "implied_pct": 50.7,
+        "name": "FanDuel",
+        "odds": -110,
+        "implied_pct": 52.4,
         "snapshot_odds": -110,
-        "best_odds": -103,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.7,
         "fair_odds": -116,
         "verdict": "PASS",
-        "edge_vs_book_pct": 3.0
+        "edge_vs_book_pct": 1.3
        },
        "jerome": {
         "win_pct": null,
@@ -33688,18 +33702,18 @@
        "pick": "Cleveland Browns @ Baltimore Ravens Under 41.5",
        "line": 41.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -103,
-        "implied_pct": 50.7,
+        "name": "DraftKings",
+        "odds": -104,
+        "implied_pct": 51.0,
         "snapshot_odds": -104,
-        "best_odds": -103,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.3,
         "fair_odds": 116,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.4
+        "edge_vs_book_pct": -4.7
        },
        "jerome": {
         "win_pct": null,
@@ -33717,7 +33731,7 @@
      "away": "Los Angeles Chargers",
      "home": "Miami Dolphins",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -33740,18 +33754,18 @@
        "pick": "Los Angeles Chargers ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -227,
-        "implied_pct": 69.4,
+        "name": "DraftKings",
+        "odds": -219,
+        "implied_pct": 68.7,
         "snapshot_odds": -219,
-        "best_odds": -210,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 63.1,
         "fair_odds": -171,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.3
+        "edge_vs_book_pct": -5.6
        },
        "jerome": {
         "win_pct": null,
@@ -33766,18 +33780,18 @@
        "pick": "Miami Dolphins ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 190,
-        "implied_pct": 34.5,
+        "name": "FanDuel",
+        "odds": 184,
+        "implied_pct": 35.2,
         "snapshot_odds": 184,
-        "best_odds": 190,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 36.9,
         "fair_odds": 171,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.4
+        "edge_vs_book_pct": 1.7
        },
        "jerome": {
         "win_pct": null,
@@ -33792,12 +33806,12 @@
        "pick": "Los Angeles Chargers -4.5",
        "line": -4.5,
        "book": {
-        "name": "Consensus (live)",
+        "name": "DraftKings",
         "odds": -105,
         "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -102,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.2,
@@ -33818,18 +33832,18 @@
        "pick": "Miami Dolphins +4.5",
        "line": 4.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "name": "DraftKings",
+        "odds": -114,
+        "implied_pct": 53.3,
         "snapshot_odds": -114,
-        "best_odds": -108,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.8,
         "fair_odds": -116,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.4
+        "edge_vs_book_pct": 0.5
        },
        "jerome": {
         "win_pct": null,
@@ -33900,7 +33914,7 @@
      "away": "Arizona Cardinals",
      "home": "New Orleans Saints",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -33923,18 +33937,18 @@
        "pick": "Arizona Cardinals ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 290,
-        "implied_pct": 25.6,
+        "name": "FanDuel",
+        "odds": 285,
+        "implied_pct": 26.0,
         "snapshot_odds": 285,
-        "best_odds": 310,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 25.4,
         "fair_odds": 294,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.2
+        "edge_vs_book_pct": -0.6
        },
        "jerome": {
         "win_pct": null,
@@ -33949,18 +33963,18 @@
        "pick": "New Orleans Saints ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -360,
-        "implied_pct": 78.3,
+        "name": "DraftKings",
+        "odds": -332,
+        "implied_pct": 76.9,
         "snapshot_odds": -332,
-        "best_odds": -350,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 74.6,
         "fair_odds": -294,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -3.7
+        "edge_vs_book_pct": -2.3
        },
        "jerome": {
         "win_pct": null,
@@ -34027,18 +34041,18 @@
        "pick": "Arizona Cardinals @ New Orleans Saints Over 44.5",
        "line": 44.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -114,
-        "implied_pct": 53.3,
+        "name": "DraftKings",
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -108,
-        "best_odds": -108,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 53.3,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.0
+        "edge_vs_book_pct": 1.4
        },
        "jerome": {
         "win_pct": null,
@@ -34054,18 +34068,18 @@
        "pick": "Arizona Cardinals @ New Orleans Saints Under 44.5",
        "line": 44.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -114,
-        "implied_pct": 53.3,
+        "name": "FanDuel",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -108,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 46.7,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.6
+        "edge_vs_book_pct": -4.5
        },
        "jerome": {
         "win_pct": null,
@@ -34083,7 +34097,7 @@
      "away": "Tampa Bay Buccaneers",
      "home": "Atlanta Falcons",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -34106,18 +34120,18 @@
        "pick": "Tampa Bay Buccaneers ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -175,
-        "implied_pct": 63.6,
+        "name": "FanDuel",
+        "odds": -176,
+        "implied_pct": 63.8,
         "snapshot_odds": -176,
-        "best_odds": -172,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 61.5,
         "fair_odds": -160,
         "verdict": "PLAY",
-        "edge_vs_book_pct": -2.1
+        "edge_vs_book_pct": -2.3
        },
        "jerome": {
         "win_pct": null,
@@ -34132,18 +34146,18 @@
        "pick": "Atlanta Falcons ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 145,
-        "implied_pct": 40.8,
+        "name": "DraftKings",
+        "odds": 152,
+        "implied_pct": 39.7,
         "snapshot_odds": 152,
-        "best_odds": 149,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 38.5,
         "fair_odds": 160,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.3
+        "edge_vs_book_pct": -1.2
        },
        "jerome": {
         "win_pct": null,
@@ -34158,18 +34172,18 @@
        "pick": "Tampa Bay Buccaneers -3.5",
        "line": -3.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 100,
-        "implied_pct": 50.0,
+        "name": "DraftKings",
+        "odds": -104,
+        "implied_pct": 51.0,
         "snapshot_odds": -104,
-        "best_odds": -100,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 49.5,
         "fair_odds": 102,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.5
+        "edge_vs_book_pct": -1.5
        },
        "jerome": {
         "win_pct": null,
@@ -34184,18 +34198,18 @@
        "pick": "Atlanta Falcons +3.5",
        "line": 3.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -120,
-        "implied_pct": 54.5,
+        "name": "DraftKings",
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -115,
-        "best_odds": -120,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 50.5,
         "fair_odds": -102,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.0
+        "edge_vs_book_pct": -3.0
        },
        "jerome": {
         "win_pct": null,
@@ -34266,7 +34280,7 @@
      "away": "Carolina Panthers",
      "home": "Pittsburgh Steelers",
      "start_et": "1:00 PM ET",
-     "status": "scheduled",
+     "status": "in_progress",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -34289,18 +34303,18 @@
        "pick": "Carolina Panthers ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -175,
-        "implied_pct": 63.6,
+        "name": "DraftKings",
+        "odds": -151,
+        "implied_pct": 60.2,
         "snapshot_odds": -151,
-        "best_odds": -165,
-        "best_book": "BetRivers"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 55.3,
         "fair_odds": -124,
         "verdict": "PASS",
-        "edge_vs_book_pct": -8.3
+        "edge_vs_book_pct": -4.9
        },
        "jerome": {
         "win_pct": null,
@@ -34315,18 +34329,18 @@
        "pick": "Pittsburgh Steelers ML",
        "line": null,
        "book": {
-        "name": "Consensus (live)",
-        "odds": 148,
-        "implied_pct": 40.3,
+        "name": "FanDuel",
+        "odds": 132,
+        "implied_pct": 43.1,
         "snapshot_odds": 132,
-        "best_odds": 148,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 44.7,
         "fair_odds": 124,
         "verdict": "PASS",
-        "edge_vs_book_pct": 4.4
+        "edge_vs_book_pct": 1.6
        },
        "jerome": {
         "win_pct": null,
@@ -34341,18 +34355,18 @@
        "pick": "Carolina Panthers -3.0",
        "line": -3,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -115,
-        "implied_pct": 53.5,
+        "name": "FanDuel",
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -105,
-        "best_odds": -115,
-        "best_book": "DraftKings"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 45.9,
         "fair_odds": 118,
         "verdict": "PASS",
-        "edge_vs_book_pct": -7.6
+        "edge_vs_book_pct": -5.3
        },
        "jerome": {
         "win_pct": null,
@@ -34367,18 +34381,18 @@
        "pick": "Pittsburgh Steelers +3.0",
        "line": 3,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "name": "FanDuel",
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -115,
-        "best_odds": -102,
-        "best_book": "BetMGM"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 54.1,
         "fair_odds": -118,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.9
+        "edge_vs_book_pct": 0.6
        },
        "jerome": {
         "win_pct": null,
@@ -34393,18 +34407,18 @@
        "pick": "Carolina Panthers @ Pittsburgh Steelers Over 42.5",
        "line": 42.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "name": "FanDuel",
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -115,
-        "best_odds": -104,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 54.6,
         "fair_odds": -120,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.7
+        "edge_vs_book_pct": 1.1
        },
        "jerome": {
         "win_pct": null,
@@ -34420,18 +34434,18 @@
        "pick": "Carolina Panthers @ Pittsburgh Steelers Under 42.5",
        "line": 42.5,
        "book": {
-        "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "name": "DraftKings",
+        "odds": -101,
+        "implied_pct": 50.2,
         "snapshot_odds": -101,
-        "best_odds": -104,
-        "best_book": "FanDuel"
+        "best_odds": null,
+        "best_book": null
        },
        "betting_bot": {
         "win_pct": 45.4,
         "fair_odds": 120,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.5
+        "edge_vs_book_pct": -4.8
        },
        "jerome": {
         "win_pct": null,
@@ -34499,17 +34513,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -155,
-        "implied_pct": 60.8,
+        "odds": -157,
+        "implied_pct": 61.1,
         "snapshot_odds": -154,
-        "best_odds": -154,
-        "best_book": "FanDuel"
+        "best_odds": -148,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 59.6,
         "fair_odds": -148,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.2
+        "edge_vs_book_pct": -1.5
        },
        "jerome": {
         "win_pct": null,
@@ -34525,17 +34539,17 @@
        "line": 3,
        "book": {
         "name": "Consensus (live)",
-        "odds": -112,
-        "implied_pct": 52.8,
+        "odds": -108,
+        "implied_pct": 51.9,
         "snapshot_odds": -112,
-        "best_odds": -112,
-        "best_book": "FanDuel"
+        "best_odds": -108,
+        "best_book": "BetMGM"
        },
        "betting_bot": {
         "win_pct": 49.3,
         "fair_odds": 103,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.5
+        "edge_vs_book_pct": -2.6
        },
        "jerome": {
         "win_pct": null,
@@ -34577,17 +34591,17 @@
        "line": 51.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -111,
-        "implied_pct": 52.6,
+        "odds": -113,
+        "implied_pct": 53.1,
         "snapshot_odds": -110,
-        "best_odds": -104,
-        "best_book": "DraftKings"
+        "best_odds": -105,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 50.3,
         "fair_odds": -101,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.3
+        "edge_vs_book_pct": -2.8
        },
        "jerome": {
         "win_pct": null,
@@ -34604,17 +34618,17 @@
        "line": 51.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -111,
-        "implied_pct": 52.6,
+        "odds": -113,
+        "implied_pct": 53.1,
         "snapshot_odds": -102,
-        "best_odds": -104,
-        "best_book": "DraftKings"
+        "best_odds": -105,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 49.7,
         "fair_odds": 101,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.9
+        "edge_vs_book_pct": -3.4
        },
        "jerome": {
         "win_pct": null,
@@ -34656,17 +34670,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -155,
-        "implied_pct": 60.8,
+        "odds": -146,
+        "implied_pct": 59.3,
         "snapshot_odds": -152,
-        "best_odds": -147,
+        "best_odds": -143,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 57.3,
         "fair_odds": -134,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.5
+        "edge_vs_book_pct": -2.0
        },
        "jerome": {
         "win_pct": null,
@@ -34682,17 +34696,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 130,
-        "implied_pct": 43.5,
+        "odds": 121,
+        "implied_pct": 45.2,
         "snapshot_odds": 136,
-        "best_odds": 136,
-        "best_book": "FanDuel"
+        "best_odds": 132,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 42.7,
         "fair_odds": 134,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.8
+        "edge_vs_book_pct": -2.5
        },
        "jerome": {
         "win_pct": null,
@@ -34839,17 +34853,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -186,
-        "implied_pct": 65.0,
+        "odds": -185,
+        "implied_pct": 64.9,
         "snapshot_odds": -180,
-        "best_odds": -177,
+        "best_odds": -180,
         "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 65.7,
         "fair_odds": -192,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 0.7
+        "edge_vs_book_pct": 0.8
        },
        "jerome": {
         "win_pct": null,
@@ -34865,17 +34879,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 155,
-        "implied_pct": 39.2,
+        "odds": 151,
+        "implied_pct": 39.8,
         "snapshot_odds": 162,
-        "best_odds": 160,
+        "best_odds": 155,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 34.3,
         "fair_odds": 192,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.9
+        "edge_vs_book_pct": -5.5
        },
        "jerome": {
         "win_pct": null,
@@ -34891,8 +34905,8 @@
        "line": -3.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -108,
-        "implied_pct": 51.9,
+        "odds": 101,
+        "implied_pct": 49.8,
         "snapshot_odds": -105,
         "best_odds": -100,
         "best_book": "FanDuel"
@@ -34901,7 +34915,7 @@
         "win_pct": 51.9,
         "fair_odds": -108,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.0
+        "edge_vs_book_pct": 2.1
        },
        "jerome": {
         "win_pct": null,
@@ -34917,17 +34931,17 @@
        "line": 3.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -113,
-        "implied_pct": 53.1,
+        "odds": -120,
+        "implied_pct": 54.5,
         "snapshot_odds": -115,
-        "best_odds": -113,
+        "best_odds": -117,
         "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 48.1,
         "fair_odds": 108,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.0
+        "edge_vs_book_pct": -6.4
        },
        "jerome": {
         "win_pct": null,
@@ -38627,7 +38641,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Sun Dec 27 2026 12:26 PM ET",
+  "generated_et": "Sun Dec 27 2026 2:14 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -38641,35 +38655,35 @@
     "url": "https://www.dailyfaceoff.com/starting-goalies",
     "ok": true,
     "mode": "live",
-    "bytes": 171153
+    "bytes": 172067
    },
    {
     "source": "espn_nhl",
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261227",
     "ok": true,
     "mode": "live",
-    "bytes": 146954
+    "bytes": 146958
    },
    {
     "source": "espn_nba",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
     "ok": true,
     "mode": "live",
-    "bytes": 238102
+    "bytes": 238060
    },
    {
     "source": "espn_nba_injuries",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
     "ok": true,
     "mode": "live",
-    "bytes": 1225053
+    "bytes": 1258113
    },
    {
     "source": "espn_cbb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 46151
+    "bytes": 47090
    },
    {
     "source": "espn_cfb",
@@ -38685,7 +38699,7 @@
     "start_et": "3:00 PM ET",
     "state": "scheduled",
     "away_goalie": "Joseph Woll",
-    "away_status": "expected",
+    "away_status": "confirmed",
     "home_goalie": "Spencer Knight",
     "home_status": "expected",
     "both_confirmed": false,
@@ -38724,7 +38738,7 @@
     "start_et": "7:00 PM ET",
     "state": "scheduled",
     "away_goalie": "Jake Oettinger",
-    "away_status": "expected",
+    "away_status": "confirmed",
     "home_goalie": "Jacob Fowler",
     "home_status": "expected",
     "both_confirmed": false,
@@ -38789,7 +38803,7 @@
      "Doubtful": 0,
      "Questionable": 0,
      "Day-To-Day": 0,
-     "Probable": 1
+     "Probable": 0
     },
     "away": [
      {
@@ -38838,22 +38852,16 @@
       "injury": "Knee"
      }
     ],
-    "home": [
-     {
-      "player": "Jabari Smith Jr.",
-      "status": "Probable",
-      "injury": "Ankle"
-     }
-    ]
+    "home": []
    },
    {
     "matchup": "WSH @ CLE",
     "start_et": "6:00 PM ET",
     "state": "scheduled",
     "away_counts": {
-     "OUT": 5,
+     "OUT": 4,
      "Doubtful": 0,
-     "Questionable": 0,
+     "Questionable": 1,
      "Day-To-Day": 0,
      "Probable": 0
     },
@@ -38866,19 +38874,14 @@
     },
     "away": [
      {
-      "player": "Kyshawn George",
-      "status": "OUT",
-      "injury": "Groin"
-     },
-     {
-      "player": "Anthony Davis",
-      "status": "OUT",
-      "injury": "Back"
-     },
-     {
       "player": "Tristan Vukcevic",
       "status": "OUT",
       "injury": "Hip"
+     },
+     {
+      "player": "Kyshawn George",
+      "status": "OUT",
+      "injury": "Groin"
      },
      {
       "player": "Justin Champagnie",
@@ -38889,6 +38892,11 @@
       "player": "Jamir Watkins",
       "status": "OUT",
       "injury": "Knee"
+     },
+     {
+      "player": "Will Riley",
+      "status": "Questionable",
+      "injury": "Head"
      }
     ],
     "home": [
@@ -38924,9 +38932,9 @@
     },
     "away": [
      {
-      "player": "Coby White",
+      "player": "Naz Reid",
       "status": "OUT",
-      "injury": "Groin"
+      "injury": "Knee"
      },
      {
       "player": "Moussa Diabate",
@@ -38934,9 +38942,9 @@
       "injury": "Concussion"
      },
      {
-      "player": "Grayson Allen",
+      "player": "Coby White",
       "status": "OUT",
-      "injury": "Knee"
+      "injury": "Groin"
      },
      {
       "player": "Kon Knueppel",
@@ -39130,20 +39138,25 @@
     "start_et": "7:00 PM ET",
     "state": "scheduled",
     "away_counts": {
-     "OUT": 3,
+     "OUT": 4,
      "Doubtful": 0,
      "Questionable": 0,
      "Day-To-Day": 0,
      "Probable": 0
     },
     "home_counts": {
-     "OUT": 3,
+     "OUT": 4,
      "Doubtful": 0,
-     "Questionable": 0,
-     "Day-To-Day": 1,
+     "Questionable": 1,
+     "Day-To-Day": 0,
      "Probable": 0
     },
     "away": [
+     {
+      "player": "Robert Williams III",
+      "status": "OUT",
+      "injury": "Rest"
+     },
      {
       "player": "Damian Lillard",
       "status": "OUT",
@@ -39162,9 +39175,14 @@
     ],
     "home": [
      {
-      "player": "Cade Cunningham",
+      "player": "Taurean Prince",
       "status": "OUT",
       "injury": "Knee"
+     },
+     {
+      "player": "John Collins",
+      "status": "OUT",
+      "injury": "Ankle"
      },
      {
       "player": "Jalen Duren",
@@ -39172,14 +39190,14 @@
       "injury": "Hamstring"
      },
      {
-      "player": "Taurean Prince",
+      "player": "Cade Cunningham",
       "status": "OUT",
       "injury": "Knee"
      },
      {
-      "player": "John Collins",
-      "status": "Day-To-Day",
-      "injury": "Ankle"
+      "player": "Tolu Smith",
+      "status": "Questionable",
+      "injury": "Knee"
      }
     ]
    },
@@ -39188,20 +39206,25 @@
     "start_et": "7:00 PM ET",
     "state": "scheduled",
     "away_counts": {
-     "OUT": 6,
+     "OUT": 7,
      "Doubtful": 0,
      "Questionable": 0,
      "Day-To-Day": 0,
      "Probable": 0
     },
     "home_counts": {
-     "OUT": 3,
+     "OUT": 4,
      "Doubtful": 1,
      "Questionable": 0,
      "Day-To-Day": 1,
      "Probable": 0
     },
     "away": [
+     {
+      "player": "Corey Kispert",
+      "status": "OUT",
+      "injury": "Personal"
+     },
      {
       "player": "Aaron Wiggins",
       "status": "OUT",
@@ -39235,6 +39258,11 @@
     ],
     "home": [
      {
+      "player": "Victor Wembanyama",
+      "status": "OUT",
+      "injury": "Ankle"
+     },
+     {
       "player": "Jayden Quaintance",
       "status": "OUT",
       "injury": "Knee"
@@ -39250,9 +39278,9 @@
       "injury": "Hamstring"
      },
      {
-      "player": "Victor Wembanyama",
+      "player": "Jordan McLaughlin",
       "status": "Doubtful",
-      "injury": "Ankle"
+      "injury": "Illness"
      },
      {
       "player": "Maliq Brown",

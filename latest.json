@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-29",
- "updated_at_et": "Tue Dec 29 2026 3:06 PM ET",
- "updated_at_iso": "2026-12-29T15:06:45-05:00",
+ "updated_at_et": "Tue Dec 29 2026 3:08 PM ET",
+ "updated_at_iso": "2026-12-29T15:08:39-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -8158,7 +8158,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Tue Dec 29 2026 3:06 PM ET"
+  "pulled_at_et": "Tue Dec 29 2026 3:08 PM ET"
  },
  "sports": {
   "NBA": {
@@ -15129,8 +15129,8 @@
         "odds": 178,
         "implied_pct": 36.0,
         "snapshot_odds": 170,
-        "best_odds": 180,
-        "best_book": "DraftKings"
+        "best_odds": 185,
+        "best_book": "BetRivers"
        },
        "betting_bot": {
         "win_pct": 33.1,
@@ -15181,7 +15181,7 @@
         "odds": -111,
         "implied_pct": 52.6,
         "snapshot_odds": -114,
-        "best_odds": -108,
+        "best_odds": -106,
         "best_book": "BetRivers"
        },
        "betting_bot": {
@@ -16507,8 +16507,8 @@
        "line": 1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "odds": -107,
+        "implied_pct": 51.7,
         "snapshot_odds": -110,
         "best_odds": -105,
         "best_book": "FanDuel"
@@ -16517,7 +16517,7 @@
         "win_pct": 53.1,
         "fair_odds": -113,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.9
+        "edge_vs_book_pct": 1.4
        },
        "jerome": {
         "win_pct": null,
@@ -28422,8 +28422,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 104,
-        "implied_pct": 49.0,
+        "odds": 102,
+        "implied_pct": 49.5,
         "snapshot_odds": 126,
         "best_odds": 110,
         "best_book": "BetRivers"
@@ -28432,7 +28432,7 @@
         "win_pct": 45.7,
         "fair_odds": 119,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.3
+        "edge_vs_book_pct": -3.8
        },
        "jerome": {
         "win_pct": null,
@@ -28448,8 +28448,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -124,
-        "implied_pct": 55.4,
+        "odds": -122,
+        "implied_pct": 55.0,
         "snapshot_odds": -142,
         "best_odds": -120,
         "best_book": "BetMGM"
@@ -28458,7 +28458,7 @@
         "win_pct": 54.3,
         "fair_odds": -119,
         "verdict": "PASS",
-        "edge_vs_book_pct": -1.1
+        "edge_vs_book_pct": -0.7
        },
        "jerome": {
         "win_pct": null,
@@ -28526,8 +28526,8 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 107,
-        "implied_pct": 48.3,
+        "odds": 110,
+        "implied_pct": 47.6,
         "snapshot_odds": -124,
         "best_odds": 110,
         "best_book": "DraftKings"
@@ -28536,7 +28536,7 @@
         "win_pct": 55.2,
         "fair_odds": -123,
         "verdict": "PASS",
-        "edge_vs_book_pct": 6.9
+        "edge_vs_book_pct": 7.6
        },
        "jerome": {
         "win_pct": null,
@@ -28553,8 +28553,8 @@
        "line": 5.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": 107,
-        "implied_pct": 48.3,
+        "odds": 110,
+        "implied_pct": 47.6,
         "snapshot_odds": 102,
         "best_odds": 110,
         "best_book": "DraftKings"
@@ -28563,7 +28563,7 @@
         "win_pct": 44.8,
         "fair_odds": 123,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.5
+        "edge_vs_book_pct": -2.8
        },
        "jerome": {
         "win_pct": null,
@@ -29409,8 +29409,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -125,
-        "implied_pct": 55.6,
+        "odds": -126,
+        "implied_pct": 55.8,
         "snapshot_odds": -125,
         "best_odds": -122,
         "best_book": "BetRivers"
@@ -29419,7 +29419,7 @@
         "win_pct": 50.7,
         "fair_odds": -103,
         "verdict": "PASS",
-        "edge_vs_book_pct": -4.9
+        "edge_vs_book_pct": -5.1
        },
        "jerome": {
         "win_pct": null,
@@ -29866,8 +29866,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -172,
-        "implied_pct": 63.2,
+        "odds": -170,
+        "implied_pct": 63.0,
         "snapshot_odds": -184,
         "best_odds": -170,
         "best_book": "BetMGM"
@@ -29876,7 +29876,7 @@
         "win_pct": 65.2,
         "fair_odds": -187,
         "verdict": "PLAY",
-        "edge_vs_book_pct": 2.0
+        "edge_vs_book_pct": 2.2
        },
        "jerome": {
         "win_pct": null,
@@ -29892,8 +29892,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 145,
-        "implied_pct": 40.8,
+        "odds": 142,
+        "implied_pct": 41.3,
         "snapshot_odds": 154,
         "best_odds": 150,
         "best_book": "DraftKings"
@@ -29902,7 +29902,7 @@
         "win_pct": 34.8,
         "fair_odds": 187,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.0
+        "edge_vs_book_pct": -6.5
        },
        "jerome": {
         "win_pct": null,
@@ -30349,8 +30349,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 175,
-        "implied_pct": 36.4,
+        "odds": 170,
+        "implied_pct": 37.0,
         "snapshot_odds": 176,
         "best_odds": 176,
         "best_book": "FanDuel"
@@ -30359,7 +30359,7 @@
         "win_pct": 33.5,
         "fair_odds": 199,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.9
+        "edge_vs_book_pct": -3.5
        },
        "jerome": {
         "win_pct": null,
@@ -44038,7 +44038,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Tue Dec 29 2026 3:07 PM ET",
+  "generated_et": "Tue Dec 29 2026 3:09 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -44059,7 +44059,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261229",
     "ok": true,
     "mode": "live",
-    "bytes": 228913
+    "bytes": 228912
    },
    {
     "source": "espn_nba",
@@ -44080,7 +44080,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261229&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 1253481
+    "bytes": 1253781
    },
    {
     "source": "espn_cfb",

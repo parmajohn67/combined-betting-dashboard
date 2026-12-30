@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-30",
- "updated_at_et": "Wed Dec 30 2026 6:21 PM ET",
- "updated_at_iso": "2026-12-30T18:21:45-05:00",
+ "updated_at_et": "Wed Dec 30 2026 6:23 PM ET",
+ "updated_at_iso": "2026-12-30T18:23:10-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -5200,7 +5200,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Wed Dec 30 2026 6:21 PM ET"
+  "pulled_at_et": "Wed Dec 30 2026 6:23 PM ET"
  },
  "sports": {
   "NBA": {
@@ -9505,8 +9505,8 @@
         "odds": -464,
         "implied_pct": 82.3,
         "snapshot_odds": -370,
-        "best_odds": -460,
-        "best_book": "FanDuel"
+        "best_odds": -440,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 77.2,
@@ -24969,17 +24969,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 202,
-        "implied_pct": 33.1,
+        "odds": 200,
+        "implied_pct": 33.3,
         "snapshot_odds": 228,
-        "best_odds": 211,
-        "best_book": "DraftKings"
+        "best_odds": 205,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 32.6,
         "fair_odds": 207,
         "verdict": "PASS",
-        "edge_vs_book_pct": -0.5
+        "edge_vs_book_pct": -0.7
        },
        "jerome": {
         "win_pct": null,
@@ -25727,8 +25727,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -550,
-        "implied_pct": 84.6,
+        "odds": -540,
+        "implied_pct": 84.4,
         "snapshot_odds": -630,
         "best_odds": -520,
         "best_book": "FanDuel"
@@ -25737,7 +25737,7 @@
         "win_pct": 82.1,
         "fair_odds": -459,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.5
+        "edge_vs_book_pct": -2.3
        },
        "jerome": {
         "win_pct": null,
@@ -25936,8 +25936,8 @@
        "line": -20.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -110,
         "best_odds": -114,
         "best_book": "DraftKings"
@@ -25946,7 +25946,7 @@
         "win_pct": 47,
         "fair_odds": 113,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.4
+        "edge_vs_book_pct": -6.5
        },
        "jerome": {
         "win_pct": null,
@@ -25962,8 +25962,8 @@
        "line": 20.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -106,
+        "implied_pct": 51.5,
         "snapshot_odds": -110,
         "best_odds": -105,
         "best_book": "BetMGM"
@@ -25972,7 +25972,7 @@
         "win_pct": 53,
         "fair_odds": -113,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.6
+        "edge_vs_book_pct": 1.5
        },
        "jerome": {
         "win_pct": null,
@@ -26616,8 +26616,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 275,
-        "implied_pct": 26.7,
+        "odds": 262,
+        "implied_pct": 27.6,
         "snapshot_odds": 250,
         "best_odds": 295,
         "best_book": "BetRivers"
@@ -26626,7 +26626,7 @@
         "win_pct": 29.1,
         "fair_odds": 244,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.4
+        "edge_vs_book_pct": 1.5
        },
        "jerome": {
         "win_pct": null,
@@ -26642,8 +26642,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -350,
-        "implied_pct": 77.8,
+        "odds": -327,
+        "implied_pct": 76.6,
         "snapshot_odds": -300,
         "best_odds": -320,
         "best_book": "FanDuel"
@@ -26652,7 +26652,7 @@
         "win_pct": 70.9,
         "fair_odds": -244,
         "verdict": "PARLAY LEG",
-        "edge_vs_book_pct": -6.9
+        "edge_vs_book_pct": -5.7
        },
        "jerome": {
         "win_pct": null,
@@ -26668,8 +26668,8 @@
        "line": 7.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "odds": -106,
+        "implied_pct": 51.5,
         "snapshot_odds": -107,
         "best_odds": -105,
         "best_book": "FanDuel"
@@ -26678,7 +26678,7 @@
         "win_pct": 53.2,
         "fair_odds": -114,
         "verdict": "PASS",
-        "edge_vs_book_pct": 2.0
+        "edge_vs_book_pct": 1.7
        },
        "jerome": {
         "win_pct": null,
@@ -26694,8 +26694,8 @@
        "line": -7.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -115,
-        "implied_pct": 53.5,
+        "odds": -116,
+        "implied_pct": 53.7,
         "snapshot_odds": -105,
         "best_odds": -114,
         "best_book": "DraftKings"
@@ -26704,7 +26704,7 @@
         "win_pct": 46.8,
         "fair_odds": 114,
         "verdict": "PASS",
-        "edge_vs_book_pct": -6.7
+        "edge_vs_book_pct": -6.9
        },
        "jerome": {
         "win_pct": null,
@@ -28742,7 +28742,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Wed Dec 30 2026 6:22 PM ET",
+  "generated_et": "Wed Dec 30 2026 6:23 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -28763,14 +28763,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230",
     "ok": true,
     "mode": "live",
-    "bytes": 104139
+    "bytes": 104163
    },
    {
     "source": "nhl_boxscore",
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020637/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12885
+    "bytes": 12689
    },
    {
     "source": "espn_nba",
@@ -28791,14 +28791,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 874981
+    "bytes": 875346
    },
    {
     "source": "espn_cfb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 52674
+    "bytes": 52092
    }
   ],
   "nhl_goalies": [

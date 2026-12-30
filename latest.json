@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-30",
- "updated_at_et": "Wed Dec 30 2026 12:20 PM ET",
- "updated_at_iso": "2026-12-30T12:20:30-05:00",
+ "updated_at_et": "Wed Dec 30 2026 12:21 PM ET",
+ "updated_at_iso": "2026-12-30T12:21:32-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -5030,7 +5030,7 @@
      "best_odds": -118,
      "best_book": "FanDuel",
      "books": {
-      "DraftKings": -120,
+      "DraftKings": -125,
       "FanDuel": -118,
       "BetRivers": -130,
       "BetMGM": -118
@@ -5202,7 +5202,7 @@
    }
   ],
   "final": [],
-  "pulled_at_et": "Wed Dec 30 2026 12:20 PM ET"
+  "pulled_at_et": "Wed Dec 30 2026 12:21 PM ET"
  },
  "sports": {
   "NBA": {
@@ -11355,11 +11355,6 @@
         "player": "Tyler Nickel",
         "status": "Day-To-Day",
         "injury": "Hamstring"
-       },
-       {
-        "player": "Landry Shamet",
-        "status": "Probable",
-        "injury": "Calf"
        }
       ],
       "h": [
@@ -18129,8 +18124,8 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": -137,
-        "implied_pct": 57.8,
+        "odds": -135,
+        "implied_pct": 57.4,
         "snapshot_odds": -132,
         "best_odds": -134,
         "best_book": "FanDuel"
@@ -18139,7 +18134,7 @@
         "win_pct": 55.6,
         "fair_odds": -125,
         "verdict": "PASS",
-        "edge_vs_book_pct": -2.2
+        "edge_vs_book_pct": -1.8
        },
        "jerome": {
         "win_pct": null,
@@ -19149,8 +19144,8 @@
         "odds": -165,
         "implied_pct": 62.3,
         "snapshot_odds": -175,
-        "best_odds": 135,
-        "best_book": "BetMGM"
+        "best_odds": -162,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 62.1,
@@ -20564,17 +20559,17 @@
        "line": null,
        "book": {
         "name": "Consensus (live)",
-        "odds": 120,
-        "implied_pct": 45.5,
+        "odds": 118,
+        "implied_pct": 45.9,
         "snapshot_odds": 125,
-        "best_odds": 128,
-        "best_book": "DraftKings"
+        "best_odds": 120,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 42.1,
         "fair_odds": 138,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.4
+        "edge_vs_book_pct": -3.8
        },
        "jerome": {
         "win_pct": null,
@@ -20594,7 +20589,7 @@
         "implied_pct": 58.3,
         "snapshot_odds": -150,
         "best_odds": -142,
-        "best_book": "FanDuel"
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 57.9,
@@ -20750,7 +20745,7 @@
         "odds": -574,
         "implied_pct": 85.2,
         "snapshot_odds": -650,
-        "best_odds": -550,
+        "best_odds": -520,
         "best_book": "FanDuel"
        },
        "betting_bot": {
@@ -20799,17 +20794,17 @@
        "line": -10.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -105,
+        "implied_pct": 51.2,
         "snapshot_odds": -111,
-        "best_odds": -106,
-        "best_book": "BetRivers"
+        "best_odds": -105,
+        "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 47.2,
         "fair_odds": 112,
         "verdict": "PASS",
-        "edge_vs_book_pct": -5.2
+        "edge_vs_book_pct": -4.0
        },
        "jerome": {
         "win_pct": null,
@@ -20825,17 +20820,17 @@
        "line": 10.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -110,
-        "implied_pct": 52.4,
+        "odds": -115,
+        "implied_pct": 53.5,
         "snapshot_odds": -109,
-        "best_odds": -110,
+        "best_odds": -115,
         "best_book": "FanDuel"
        },
        "betting_bot": {
         "win_pct": 52.8,
         "fair_odds": -112,
         "verdict": "PASS",
-        "edge_vs_book_pct": 0.4
+        "edge_vs_book_pct": -0.7
        },
        "jerome": {
         "win_pct": null,
@@ -21897,8 +21892,8 @@
        "line": -1.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -101,
-        "implied_pct": 50.2,
+        "odds": -102,
+        "implied_pct": 50.5,
         "snapshot_odds": -108,
         "best_odds": 100,
         "best_book": "BetMGM"
@@ -21907,7 +21902,7 @@
         "win_pct": 46.6,
         "fair_odds": 115,
         "verdict": "PASS",
-        "edge_vs_book_pct": -3.6
+        "edge_vs_book_pct": -3.9
        },
        "jerome": {
         "win_pct": null,
@@ -23678,8 +23673,8 @@
         "odds": -150,
         "implied_pct": 60.0,
         "snapshot_odds": -172,
-        "best_odds": -141,
-        "best_book": "BetRivers"
+        "best_odds": -148,
+        "best_book": "DraftKings"
        },
        "betting_bot": {
         "win_pct": 57.5,
@@ -25191,8 +25186,8 @@
        "line": 8.5,
        "book": {
         "name": "Consensus (live)",
-        "odds": -105,
-        "implied_pct": 51.2,
+        "odds": -106,
+        "implied_pct": 51.5,
         "snapshot_odds": -110,
         "best_odds": -104,
         "best_book": "DraftKings"
@@ -25201,7 +25196,7 @@
         "win_pct": 52.4,
         "fair_odds": -110,
         "verdict": "PASS",
-        "edge_vs_book_pct": 1.2
+        "edge_vs_book_pct": 0.9
        },
        "jerome": {
         "win_pct": null,
@@ -28729,7 +28724,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Wed Dec 30 2026 12:20 PM ET",
+  "generated_et": "Wed Dec 30 2026 12:21 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -28764,7 +28759,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
     "ok": true,
     "mode": "live",
-    "bytes": 1233290
+    "bytes": 1222101
    },
    {
     "source": "espn_cbb",
@@ -28778,7 +28773,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 52302
+    "bytes": 52296
    }
   ],
   "nhl_goalies": [
@@ -29095,7 +29090,7 @@
      "Doubtful": 0,
      "Questionable": 0,
      "Day-To-Day": 1,
-     "Probable": 1
+     "Probable": 0
     },
     "home_counts": {
      "OUT": 3,
@@ -29119,11 +29114,6 @@
       "player": "Tyler Nickel",
       "status": "Day-To-Day",
       "injury": "Hamstring"
-     },
-     {
-      "player": "Landry Shamet",
-      "status": "Probable",
-      "injury": "Calf"
      }
     ],
     "home": [

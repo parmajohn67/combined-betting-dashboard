@@ -3,7 +3,7 @@
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-30",
  "updated_at_et": "Wed Dec 30 2026 3:27 PM ET",
- "updated_at_iso": "2026-12-30T15:27:21-05:00",
+ "updated_at_iso": "2026-12-30T15:27:47-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -28742,7 +28742,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Wed Dec 30 2026 3:27 PM ET",
+  "generated_et": "Wed Dec 30 2026 3:28 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -28784,7 +28784,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 892044
+    "bytes": 891563
    },
    {
     "source": "espn_cfb",

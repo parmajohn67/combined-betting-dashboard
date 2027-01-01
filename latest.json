@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-31",
- "updated_at_et": "Thu Dec 31 2026 9:33 PM ET",
- "updated_at_iso": "2026-12-31T21:33:41-05:00",
+ "updated_at_et": "Thu Dec 31 2026 9:49 PM ET",
+ "updated_at_iso": "2026-12-31T21:49:04-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -6421,13 +6421,12 @@
      "name": "Consensus",
      "odds": -127,
      "implied_pct": 55.9,
-     "best_odds": 105,
-     "best_book": "BetMGM",
+     "best_odds": -122,
+     "best_book": "FanDuel",
      "books": {
       "DraftKings": -140,
       "FanDuel": -122,
-      "BetRivers": -127,
-      "BetMGM": 105
+      "BetRivers": -127
      },
      "source": "Action Network live"
     },
@@ -6641,7 +6640,7 @@
     }
    }
   ],
-  "pulled_at_et": "Thu Dec 31 2026 9:33 PM ET"
+  "pulled_at_et": "Thu Dec 31 2026 9:49 PM ET"
  },
  "sports": {
   "NBA": {
@@ -37924,7 +37923,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Thu Dec 31 2026 9:34 PM ET",
+  "generated_et": "Thu Dec 31 2026 9:49 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -37945,7 +37944,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 212330
+    "bytes": 211551
    },
    {
     "source": "nhl_boxscore",
@@ -38001,14 +38000,14 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12482
+    "bytes": 12570
    },
    {
     "source": "espn_nba",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 185195
+    "bytes": 185686
    },
    {
     "source": "espn_nba_injuries",
@@ -38022,14 +38021,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261231&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 888167
+    "bytes": 892018
    },
    {
     "source": "espn_cfb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 68953
+    "bytes": 69286
    }
   ],
   "nhl_goalies": [

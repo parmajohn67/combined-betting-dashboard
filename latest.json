@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-31",
- "updated_at_et": "Thu Dec 31 2026 10:04 PM ET",
- "updated_at_iso": "2026-12-31T22:04:27-05:00",
+ "updated_at_et": "Thu Dec 31 2026 10:19 PM ET",
+ "updated_at_iso": "2026-12-31T22:19:51-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -6640,7 +6640,7 @@
     }
    }
   ],
-  "pulled_at_et": "Thu Dec 31 2026 10:04 PM ET"
+  "pulled_at_et": "Thu Dec 31 2026 10:19 PM ET"
  },
  "sports": {
   "NBA": {
@@ -37923,7 +37923,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Thu Dec 31 2026 10:04 PM ET",
+  "generated_et": "Thu Dec 31 2026 10:20 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -37944,7 +37944,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 214334
+    "bytes": 218651
    },
    {
     "source": "nhl_boxscore",
@@ -37993,21 +37993,21 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12762
+    "bytes": 12766
    },
    {
     "source": "nhl_boxscore",
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12572
+    "bytes": 12656
    },
    {
     "source": "espn_nba",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 185358
+    "bytes": 185066
    },
    {
     "source": "espn_nba_injuries",
@@ -38021,14 +38021,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261231&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 893788
+    "bytes": 893802
    },
    {
     "source": "espn_cfb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 69229
+    "bytes": 69309
    }
   ],
   "nhl_goalies": [

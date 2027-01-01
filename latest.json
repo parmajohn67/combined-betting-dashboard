@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2026-12-31",
- "updated_at_et": "Thu Dec 31 2026 9:49 PM ET",
- "updated_at_iso": "2026-12-31T21:49:04-05:00",
+ "updated_at_et": "Thu Dec 31 2026 10:04 PM ET",
+ "updated_at_iso": "2026-12-31T22:04:27-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -6640,7 +6640,7 @@
     }
    }
   ],
-  "pulled_at_et": "Thu Dec 31 2026 9:49 PM ET"
+  "pulled_at_et": "Thu Dec 31 2026 10:04 PM ET"
  },
  "sports": {
   "NBA": {
@@ -26012,7 +26012,7 @@
          "fair_odds": 331
         }
        ],
-       "prelock_goalie": "Scott Wedgewood",
+       "prelock_goalie": "S. Wedgewood",
        "prelock_status": "confirmed"
       },
       "home": {
@@ -26038,7 +26038,7 @@
          "fair_odds": 376
         }
        ],
-       "prelock_goalie": "Karel Vejmelka",
+       "prelock_goalie": "K. Vejmelka",
        "prelock_status": "confirmed"
       }
      },
@@ -35774,7 +35774,7 @@
      "away": "Cornell Big Red",
      "home": "Gonzaga Bulldogs",
      "start_et": "8:00 PM ET",
-     "status": "in_progress",
+     "status": "final",
      "neutral_site": false,
      "venue": "McCarthey Athletic Center",
      "final_score": null,
@@ -37923,14 +37923,14 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Thu Dec 31 2026 9:49 PM ET",
+  "generated_et": "Thu Dec 31 2026 10:04 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
     "url": "https://api-web.nhle.com/v1/schedule/2026-12-31",
     "ok": true,
     "mode": "live",
-    "bytes": 101025
+    "bytes": 101023
    },
    {
     "source": "dfo",
@@ -37944,7 +37944,7 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 211551
+    "bytes": 214334
    },
    {
     "source": "nhl_boxscore",
@@ -37986,28 +37986,28 @@
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020647/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 13009
+    "bytes": 13731
    },
    {
     "source": "nhl_boxscore",
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020648/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12761
+    "bytes": 12762
    },
    {
     "source": "nhl_boxscore",
     "url": "https://api-web.nhle.com/v1/gamecenter/2026020649/boxscore",
     "ok": true,
     "mode": "live",
-    "bytes": 12570
+    "bytes": 12572
    },
    {
     "source": "espn_nba",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
     "ok": true,
     "mode": "live",
-    "bytes": 185686
+    "bytes": 185358
    },
    {
     "source": "espn_nba_injuries",
@@ -38021,14 +38021,14 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261231&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 892018
+    "bytes": 893788
    },
    {
     "source": "espn_cfb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261231&groups=80",
     "ok": true,
     "mode": "live",
-    "bytes": 69286
+    "bytes": 69229
    }
   ],
   "nhl_goalies": [
@@ -38101,9 +38101,9 @@
     "matchup": "COL @ UTA",
     "start_et": "6:00 PM ET",
     "state": "final",
-    "away_goalie": "Scott Wedgewood",
+    "away_goalie": "S. Wedgewood",
     "away_status": "confirmed",
-    "home_goalie": "Karel Vejmelka",
+    "home_goalie": "K. Vejmelka",
     "home_status": "confirmed",
     "both_confirmed": true,
     "game_goalie_status": "confirmed",

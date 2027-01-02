@@ -2,8 +2,8 @@
  "schema_version": 1,
  "title": "Combined Picks & Projections - Betting Bot Model vs Jerome's Model vs Sportsbooks",
  "slate_date": "2027-01-01",
- "updated_at_et": "Fri Jan 1 2027 9:47 PM ET",
- "updated_at_iso": "2027-01-01T21:47:18-05:00",
+ "updated_at_et": "Fri Jan 1 2027 10:02 PM ET",
+ "updated_at_iso": "2027-01-01T22:02:39-05:00",
  "models": [
   "Betting Bot Model",
   "Jerome's Model"
@@ -125,7 +125,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -1874,7 +1874,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -2934,7 +2934,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3729,7 +3729,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -3994,7 +3994,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4365,7 +4365,7 @@
    "game": "Los Angeles Clippers @ Toronto Raptors",
    "market": "player_prop",
    "source": "Betting Bot Model · Ready",
-   "game_status": "in_progress",
+   "game_status": "final",
    "book": {
     "name": "DraftKings",
     "abbr": "DK",
@@ -4839,7 +4839,7 @@
     }
    }
   ],
-  "pulled_at_et": "Fri Jan 1 2027 9:47 PM ET"
+  "pulled_at_et": "Fri Jan 1 2027 10:02 PM ET"
  },
  "sports": {
   "NBA": {
@@ -4904,7 +4904,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -5924,7 +5924,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -6689,7 +6689,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -7250,7 +7250,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -7403,7 +7403,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -7658,7 +7658,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -7864,7 +7864,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -7966,7 +7966,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -8223,7 +8223,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -9243,7 +9243,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -10008,7 +10008,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -10569,7 +10569,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -10722,7 +10722,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -10977,7 +10977,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "player_prop",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -11183,7 +11183,7 @@
      "game": "Los Angeles Clippers @ Toronto Raptors",
      "market": "moneyline",
      "source": "Betting Bot Model · Ready",
-     "game_status": "in_progress",
+     "game_status": "final",
      "book": {
       "name": "DraftKings",
       "abbr": "DK",
@@ -11468,14 +11468,14 @@
         "injury": "Rest"
        },
        {
-        "player": "Keldon Johnson",
-        "status": "OUT",
-        "injury": "Hamstring"
-       },
-       {
         "player": "Stephon Castle",
         "status": "OUT",
         "injury": "Rest"
+       },
+       {
+        "player": "Keldon Johnson",
+        "status": "OUT",
+        "injury": "Hamstring"
        },
        {
         "player": "Jayden Quaintance",
@@ -12121,7 +12121,7 @@
      "away": "Los Angeles Clippers",
      "home": "Toronto Raptors",
      "start_et": "7:30 PM ET",
-     "status": "in_progress",
+     "status": "final",
      "neutral_site": false,
      "venue": null,
      "final_score": null,
@@ -22456,7 +22456,7 @@
   ]
  },
  "prelock_status": {
-  "generated_et": "Fri Jan 01 2027 9:47 PM ET",
+  "generated_et": "Fri Jan 01 2027 10:02 PM ET",
   "sources": [
    {
     "source": "nhl_schedule",
@@ -22519,21 +22519,21 @@
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
     "ok": true,
     "mode": "live",
-    "bytes": 94365
+    "bytes": 93976
    },
    {
     "source": "espn_nba_injuries",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
     "ok": true,
     "mode": "live",
-    "bytes": 1481055
+    "bytes": 1481323
    },
    {
     "source": "espn_cbb",
     "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=300",
     "ok": true,
     "mode": "live",
-    "bytes": 284461
+    "bytes": 284462
    },
    {
     "source": "espn_cfb",
@@ -22636,14 +22636,14 @@
       "injury": "Rest"
      },
      {
-      "player": "Keldon Johnson",
-      "status": "OUT",
-      "injury": "Hamstring"
-     },
-     {
       "player": "Stephon Castle",
       "status": "OUT",
       "injury": "Rest"
+     },
+     {
+      "player": "Keldon Johnson",
+      "status": "OUT",
+      "injury": "Hamstring"
      },
      {
       "player": "Jayden Quaintance",
@@ -22785,12 +22785,12 @@
    {
     "matchup": "LAC @ TOR",
     "start_et": "7:30 PM ET",
-    "state": "in_progress",
+    "state": "final",
     "away_counts": {
-     "OUT": 4,
+     "OUT": 5,
      "Doubtful": 0,
      "Questionable": 0,
-     "Day-To-Day": 1,
+     "Day-To-Day": 0,
      "Probable": 0
     },
     "home_counts": {
@@ -22801,6 +22801,11 @@
      "Probable": 0
     },
     "away": [
+     {
+      "player": "Jalen Pickett",
+      "status": "OUT",
+      "injury": "Calf"
+     },
      {
       "player": "Baba Miller",
       "status": "OUT",
@@ -22820,11 +22825,6 @@
       "player": "Jordan Miller",
       "status": "OUT",
       "injury": "Shoulder"
-     },
-     {
-      "player": "Jalen Pickett",
-      "status": "Day-To-Day",
-      "injury": "Calf"
      }
     ],
     "home": [
